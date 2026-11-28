@@ -26,7 +26,7 @@
 
 Полный перевод глав 1-5 и всех 11 концовок (9 шрифтов, дневник, русский поиск), «Атлас мыслей», таблица .CT и сохранение.
 
-**[Ранний доступ на Boosty (от 120 ₽)](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323)** · [GitHub](https://github.com/neoru-droid/am-i-nima-ru)
+**[Ранний доступ на Boosty (от 120 ₽)](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323)** · [GitHub](https://github.com/neoru-droid/am-i-nima-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3847378430)
 
 ### HARMA
 
@@ -118,7 +118,7 @@
 
 Панель «Механизм слота» на 15 функций, русская таблица .CT (12 скриптов) и стартовое сохранение на 10 000 оригинита и все 113 улучшений кузни.
 
-**[Ранний доступ на Boosty (от 120 ₽)](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)** · [GitHub](https://github.com/neoru-droid/slotbound-mod-ru)
+**[Страница игры на Boosty](https://boosty.to/cd_tixo/posts/d014d4a8-d162-4abb-9a5d-ee4614fb1b8e)** · [GitHub](https://github.com/neoru-droid/slotbound-mod-ru)
 
 ### No Asteroids
 
