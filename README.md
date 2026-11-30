@@ -77,6 +77,12 @@
 
 ## Мод-меню и таблицы Cheat Engine
 
+### Transport Fever 3
+
+Нативный Lua-пакет «Пульт диспетчера» + «Конструктор карты» + «Все эпохи (1850-2050)» (0 .exe, Windows / Steam Deck / macOS) и таблица .CT (5 скриптов).
+
+**[Ранний доступ на Boosty (от 120 ₽)](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a)** · [GitHub](https://github.com/neoru-droid/transport-fever-3-mod-ru)
+
 ### 9 Kings
 
 «Стол Короля» (доска 5x5, 140 карт в руку, 145 указов, дипломатия, 10 королей ур. 99), таблица .CT (4 строки) и стартовое сохранение.
@@ -169,7 +175,7 @@ Chaos Mod Pro v1.0 (33 эффекта, Twitch/OBS) + бесплатный Lite, 
 
 ### How They Built the Pyramids
 
-Лагерь 10 уровня со старта, запас монет, кирпичей и глины, быстрый бег, лёгкая переноска блоков и защита от жары.
+Скрижаль Зодчего v2.0: достройка ярусов, Золотой кирпич, казна, золото, ушабти, сушка x25, конвейеры x4, экипировка торговца и телепорты.
 
 **[Страница игры на Boosty](https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a)** · [GitHub](https://github.com/neoru-droid/how-they-built-the-pyramids-mod-ru)
 
