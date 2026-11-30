@@ -7,7 +7,7 @@
 
 Делаю русификаторы со шрифтами, мод-меню на русском и таблицы Cheat Engine для одиночных игр (Windows, Steam Deck и macOS).
 
-Русификаторы, таблицы .CT, сохранения и фиксы под патчи Steam открыты бесплатно сразу; новые мод-меню выходят на Boosty на 14 дней раньше, затем открываются всем.
+Русификаторы, таблицы .CT, сохранения и фиксы под патчи Steam открыты бесплатно сразу; инди мод-меню выходят на Boosty на 14 дней раньше (от 120 ₽), флагманы - на 30 дней (290 ₽), затем открываются всем.
 
 **[Каталог с поиском (neoru-droid.github.io)](https://neoru-droid.github.io/)** · **[Отслеживать патчи на Boosty (бесплатно)](https://boosty.to/cd_tixo)** · **[Telegram-канал](https://t.me/neoru_droid)** · **[Страница на Boosty](https://boosty.to/cd_tixo)** · **[Руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)**
 
@@ -81,7 +81,7 @@
 
 Нативный Lua-пакет «Пульт диспетчера» + «Конструктор карты» + «Все эпохи (1850-2050)» (0 .exe, Windows / Steam Deck / macOS) и таблица .CT (5 скриптов).
 
-**[Ранний доступ на Boosty (от 120 ₽)](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a)** · [GitHub](https://github.com/neoru-droid/transport-fever-3-mod-ru)
+**[Ранний доступ на Boosty (290 ₽)](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a)** · [GitHub](https://github.com/neoru-droid/transport-fever-3-mod-ru)
 
 ### 9 Kings
 
