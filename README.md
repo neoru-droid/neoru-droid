@@ -32,6 +32,7 @@
 
 | Игра (демо и файлы) | Что внутри | Ссылки |
 | --- | --- | --- |
+| **[SULFUR](https://neoru-droid.github.io/games/sulfur/)** | «Книга Прихода» для SULFUR 1.0: страховка лута, 1 781 рецепт Кулинарии, Мастерская масел, Каталог, 14 биомов, бесплатный Lite, .CT и сейв. | [Boosty · от 120 ₽](https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4) · [GitHub](https://github.com/neoru-droid/sulfur-mod-ru) |
 | **[Warhammer 40,000: Dawn of War IV](https://neoru-droid.github.io/games/dawn-of-war-4/)** | Нативный модуль «Тактический когитатор» (бесплатный Lite на 4 вкладки + Full с Песочницей и Режиссёром боя на 18 отрядов) и таблица .CT (5 скриптов). | [Boosty · 290 ₽](https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5) · [GitHub](https://github.com/neoru-droid/dawn-of-war-4-mod-ru) |
 | **[Warhammer Survivors](https://neoru-droid.github.io/games/warhammer-survivors/)** | «Когитатор Оружейной» (40K и AoS, эволюции, ДПС, 194 оружия и 20 Таро, 170 красок Citadel), бесплатный Lite, таблица .CT и сейв. | [Boosty · от 120 ₽](https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24) · [GitHub](https://github.com/neoru-droid/warhammer-survivors-mod-ru) |
 | **[Transport Fever 3](https://neoru-droid.github.io/games/transport-fever-3/)** | Нативные Lua-моды «Пульт диспетчера» + «Конструктор карты» + бесплатный Lite + «Все эпохи (1850-2050)» и таблица .CT (5 скриптов). | [Boosty · 290 ₽](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a) · [GitHub](https://github.com/neoru-droid/transport-fever-3-mod-ru) |
