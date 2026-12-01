@@ -9,7 +9,7 @@
 
 Русификаторы, таблицы .CT, сохранения и фиксы под патчи Steam открыты бесплатно сразу; инди мод-меню выходят на Boosty на 14 дней раньше (от 120 ₽), флагманы - на 30 дней (290 ₽), затем открываются всем.
 
-**[Каталог с поиском (neoru-droid.github.io)](https://neoru-droid.github.io/)** · **[Boosty](https://boosty.to/cd_tixo)** · **[Руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)**
+**[Каталог с поиском (neoru-droid.github.io)](https://neoru-droid.github.io/)** · **[Telegram-канал](https://t.me/neoru_droid)** · **[Boosty](https://boosty.to/cd_tixo)** · **[Руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)**
 
 ## Русификаторы и сборки 2-в-1
 
@@ -32,6 +32,7 @@
 
 | Игра (демо и файлы) | Что внутри | Ссылки |
 | --- | --- | --- |
+| **[Warhammer Survivors](https://neoru-droid.github.io/games/warhammer-survivors/)** | «Когитатор Оружейной» (40K и AoS, эволюции, ДПС, 194 оружия и 20 Таро, 170 красок Citadel), бесплатный Lite, таблица .CT и сейв. | [Boosty · от 120 ₽](https://boosty.to/cd_tixo/posts/f91c309c-1582-4060-8b03-157e42ad5b24) · [GitHub](https://github.com/neoru-droid/warhammer-survivors-mod-ru) |
 | **[Transport Fever 3](https://neoru-droid.github.io/games/transport-fever-3/)** | Нативный Lua-пакет «Пульт диспетчера» + «Конструктор карты» + «Все эпохи (1850-2050)» (0 .exe, Windows / Steam Deck / macOS) и таблица .CT (5 скриптов). | [Boosty · 290 ₽](https://boosty.to/cd_tixo/posts/11cbb1b2-813c-4396-a27d-e9e38ced709a) · [GitHub](https://github.com/neoru-droid/transport-fever-3-mod-ru) |
 | **[9 Kings](https://neoru-droid.github.io/games/9-kings/)** | «Стол Короля» (доска 5x5, 140 карт в руку, 145 указов, дипломатия, 10 королей ур. 99), таблица .CT (4 строки) и стартовое сохранение. | [Boosty · от 120 ₽](https://boosty.to/cd_tixo/posts/e2c3875c-7774-4746-8ce8-1cc6cbf8458a) · [GitHub](https://github.com/neoru-droid/9-kings-mod-ru) |
 | **[Grand Theft Auto VI](https://neoru-droid.github.io/games/gta-6/)** | Chaos Mod Pro v1.0 (33 эффекта, Twitch/OBS) + бесплатный Lite, Мод-меню v1.2 (50 авто, 24 ствола, Slow-Mo 0.25x), лаунчер v1.2, .CT и сейв 34%. | [Boosty · от 120 ₽](https://boosty.to/cd_tixo/posts/3125814a-d16f-400d-b965-01db6f48d97b) |
