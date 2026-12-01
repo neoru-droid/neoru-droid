@@ -15,6 +15,7 @@
 
 | Игра (демо и файлы) | Что внутри | Ссылки |
 | --- | --- | --- |
+| **[Rage in Peace](https://neoru-droid.github.io/games/rage-in-peace/)** | Все 2 052 строки сюжета и меню, 4 кириллических SDF-шрифта, логотип Т.Р.А.Г.И.К. и штамп ПОГИБ без правки файлов игры. | [GitHub](https://github.com/neoru-droid/rage-in-peace-ru) |
 | **[Am I Nima](https://neoru-droid.github.io/games/am-i-nima/)** | 12 000+ строк, 9 шрифтов, 10 перерисованных текстур (дневник, доски, стол, дверь) и кириллический замок + «Тетрадь Нимы» v1.1, .CT и сейв. | [Boosty · от 120 ₽](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323) · [GitHub](https://github.com/neoru-droid/am-i-nima-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3847378430) |
 | **[HARMA](https://neoru-droid.github.io/games/harma/)** | 7 825 строк перевода, шрифт Alegreya HL и 52 спрайта кнопок, «Кодекс Хармы» (12 функций), таблица .CT и сохранение. | [Boosty · от 120 ₽](https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a) · [GitHub](https://github.com/neoru-droid/harma-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3846639642) |
 | **[Rekindled: Cozy Tavern Life](https://neoru-droid.github.io/games/rekindled/)** | 1 630 ключей текста, 4 кириллических шрифта, «Книга трактирщика» на 16 функций, таблица .CT и сохранение 1-го дня. | [Boosty · от 120 ₽](https://boosty.to/cd_tixo/posts/be1a3886-76d1-4d95-b90d-56ecaff4d976) · [GitHub](https://github.com/neoru-droid/rekindled-ru) |
