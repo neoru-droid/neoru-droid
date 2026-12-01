@@ -9,7 +9,7 @@
 
 Русификаторы, таблицы .CT, сохранения и фиксы под патчи Steam открыты бесплатно сразу; инди мод-меню выходят на Boosty на 14 дней раньше (от 120 ₽), флагманы - на 30 дней (290 ₽), затем открываются всем.
 
-**[Каталог с поиском (neoru-droid.github.io)](https://neoru-droid.github.io/)** · **[Telegram-канал](https://t.me/neoru_droid)** · **[Boosty](https://boosty.to/cd_tixo)** · **[Руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)**
+**[Каталог с поиском (neoru-droid.github.io)](https://neoru-droid.github.io/)** · **[Boosty](https://boosty.to/cd_tixo)** · **[Руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)**
 
 ## Русификаторы и сборки 2-в-1
 
@@ -25,6 +25,7 @@
 | **[Frontier Tale](https://neoru-droid.github.io/games/frontier-tale/)** | Сюжетные диалоги, предметы, рецепты, задания, мини-карта и редактор карт (7 401 строка) под патч 2.2.1. | [Boosty](https://boosty.to/cd_tixo/posts/486ebb53-422d-4023-9da7-b1fdbc0b2a7f) · [GitHub](https://github.com/neoru-droid/frontier-tale-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840837132) |
 | **[Zombies Aren't Real](https://neoru-droid.github.io/games/zombies-arent-real/)** | 3 104 строки кампании, редактора и кооператива под 0.45.1 с пиксельным шрифтом 8x8, мод-меню на 20 функций и таблицей .CT. | [Boosty](https://boosty.to/cd_tixo/posts/0ec0506b-063f-4be2-a788-40ebe320add7) · [GitHub](https://github.com/neoru-droid/zombies-arent-real-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840725363) |
 | **[We March as One](https://neoru-droid.github.io/games/we-march-as-one/)** | Кампания на 50 уровней, древо навыков и все 30 достижений на 5 кириллических шрифтах игры плюс опции золота и славы. | [Boosty](https://boosty.to/cd_tixo/posts/73fae114-79d9-4305-99cc-8d8af1d157ce) · [GitHub](https://github.com/neoru-droid/we-march-as-one-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840161059) |
+| **[Grim Trials](https://neoru-droid.github.io/games/grim-trials/)** | Полный перевод всех 4 169 строк сюжета, навыков, благословений, снаряжения и достижений с родными кириллическими шрифтами Gentium Book Plus. | [GitHub](https://github.com/neoru-droid/grim-trials-ru) |
 
 ## Мод-меню и таблицы Cheat Engine
 
