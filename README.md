@@ -26,6 +26,7 @@
 | **[Zombies Aren't Real](https://neoru-droid.github.io/games/zombies-arent-real/)** | 3 104 строки кампании, редактора и кооператива под 0.45.1 с пиксельным шрифтом 8x8, мод-меню на 20 функций и таблицей .CT. | [Boosty](https://boosty.to/cd_tixo/posts/0ec0506b-063f-4be2-a788-40ebe320add7) · [GitHub](https://github.com/neoru-droid/zombies-arent-real-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840725363) |
 | **[We March as One](https://neoru-droid.github.io/games/we-march-as-one/)** | Кампания на 50 уровней, древо навыков и все 30 достижений на 5 кириллических шрифтах игры плюс опции золота и славы. | [Boosty](https://boosty.to/cd_tixo/posts/73fae114-79d9-4305-99cc-8d8af1d157ce) · [GitHub](https://github.com/neoru-droid/we-march-as-one-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840161059) |
 | **[Grim Trials](https://neoru-droid.github.io/games/grim-trials/)** | Полный перевод всех 4 169 строк сюжета, навыков, благословений, снаряжения и достижений с родными кириллическими шрифтами Gentium Book Plus. | [GitHub](https://github.com/neoru-droid/grim-trials-ru) |
+| **[Broken Reality](https://neoru-droid.github.io/games/broken-reality/)** | Полный перевод всех 1 680 строк (7 баз диалогов, 30 заданий, 3D-реплики, браузер, терминалы, HUD) и 35 имён персонажей без правки файлов игры. | [GitHub](https://github.com/neoru-droid/broken-reality-ru) |
 
 ## Мод-меню и таблицы Cheat Engine
 
