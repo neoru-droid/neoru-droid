@@ -11,12 +11,13 @@ In-game mod menus, trainers and Cheat Engine (.CT) tables for single-player PC a
 
 Cheat Engine (.CT) tables, Lite packs and Steam patch fixes are free on day one. New indie mod menus unlock 14 days early on Boosty (120 RUB / ~$1.9 first month), flagships 30 days early (290 RUB / ~$3.8), then open for everyone. Boosty accepts PayPal and international cards.
 
-**[English Catalog (neoru-droid.github.io/en)](https://neoru-droid.github.io/en/)** · **[Boosty](https://boosty.to/cd_tixo)**
+**[English Catalog (neoru-droid.github.io/en)](https://neoru-droid.github.io/en/)** · **[Telegram](https://t.me/neoru_droid)** · **[Boosty](https://boosty.to/cd_tixo)**
 
 ## Mod Menus & Cheat Engine Tables
 
 | Game (demo & files) | What is inside | Links |
 | --- | --- | --- |
+| **[Orion Blue](https://neoru-droid.github.io/en/games/orion-blue/)** | Orion Captain's Log (EN / RU): no line snap, 847-item & 30-fish spawner, live 14-villager favorite gifts guide, fleet unlocks, free Lite, .CT & save. | [Boosty · ~$1.9](https://boosty.to/cd_tixo/posts/ad442812-8987-4198-af5e-2f5c529e1e7c) · [GitHub](https://github.com/neoru-droid/orion-blue-mod-ru) |
 | **[GrimKeep](https://neoru-droid.github.io/en/games/grimkeep/)** | Dice Cup mod menu for GrimKeep: 1-6 die face editor, 10 special dice, 296-item Grimoire spawner, combat & map director, free Lite, .CT table, and save. | [Boosty · ~$1.9](https://boosty.to/cd_tixo/posts/df614f99-f1d8-4de7-bbf2-9179d3002e81) · [GitHub](https://github.com/neoru-droid/grimkeep-mod-ru) |
 | **[SULFUR](https://neoru-droid.github.io/en/games/sulfur/)** | Book of the Parish for SULFUR 1.0: death loot insurance, 1,781-recipe Cookbook, Oil Workshop, item catalog, 14 biomes, free Lite, .CT table, and save. | [Boosty · ~$1.9](https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4) · [GitHub](https://github.com/neoru-droid/sulfur-mod-ru) |
 | **[Warhammer 40,000: Dawn of War IV](https://neoru-droid.github.io/en/games/dawn-of-war-4/)** | Tactical Cogitator (RU / EN): free Lite v1.2, Full v1.3 (full sandbox, one-hit kill, AI drain & 74-unit Battle Director for 5 factions) and .CT v1.2. | [Boosty · ~$3.8](https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5) · [GitHub](https://github.com/neoru-droid/dawn-of-war-4-mod-ru) |
@@ -57,7 +58,7 @@ Cheat Engine (.CT) tables, Lite packs and Steam patch fixes are free on day one.
 
 Русификаторы, таблицы .CT, сохранения и фиксы под патчи Steam открыты бесплатно сразу; инди мод-меню выходят на Boosty на 14 дней раньше (от 120 ₽), флагманы - на 30 дней (290 ₽), затем открываются всем.
 
-**[Каталог с поиском (neoru-droid.github.io)](https://neoru-droid.github.io/)** · **[Boosty](https://boosty.to/cd_tixo)** · **[Руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)**
+**[Каталог с поиском (neoru-droid.github.io)](https://neoru-droid.github.io/)** · **[Telegram-канал](https://t.me/neoru_droid)** · **[Boosty](https://boosty.to/cd_tixo)** · **[Руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)**
 
 ## Русификаторы и сборки 2-в-1
 
@@ -80,6 +81,7 @@ Cheat Engine (.CT) tables, Lite packs and Steam patch fixes are free on day one.
 
 | Игра (демо и файлы) | Что внутри | Ссылки |
 | --- | --- | --- |
+| **[Orion Blue](https://neoru-droid.github.io/games/orion-blue/)** | «Бортовой журнал Ориона» (RU / EN): рыбалка без обрыва, каталог 847 предметов и 30 рыб, шпаргалка подарков 14 жителей, флот, Lite, .CT и сейв. | [Boosty · от 120 ₽](https://boosty.to/cd_tixo/posts/ad442812-8987-4198-af5e-2f5c529e1e7c) · [GitHub](https://github.com/neoru-droid/orion-blue-mod-ru) |
 | **[GrimKeep](https://neoru-droid.github.io/games/grimkeep/)** | «Чаша Костей» для GrimKeep: стол костей 1-6, 10 особых костей, русский Гримуар на 296 предметов, режиссёр боя и карты, бесплатный Lite, .CT и сейв. | [Boosty · от 120 ₽](https://boosty.to/cd_tixo/posts/df614f99-f1d8-4de7-bbf2-9179d3002e81) · [GitHub](https://github.com/neoru-droid/grimkeep-mod-ru) |
 | **[SULFUR](https://neoru-droid.github.io/games/sulfur/)** | «Книга Прихода» для SULFUR 1.0: страховка лута, 1 781 рецепт Кулинарии, Мастерская масел, Каталог, 14 биомов, бесплатный Lite, .CT и сейв. | [Boosty · от 120 ₽](https://boosty.to/cd_tixo/posts/6d4d5750-9c07-406b-970b-0db21ce0a5f4) · [GitHub](https://github.com/neoru-droid/sulfur-mod-ru) |
 | **[Warhammer 40,000: Dawn of War IV](https://neoru-droid.github.io/games/dawn-of-war-4/)** | Тактический когитатор (RU / EN): бесплатный Lite v1.2, Full v1.3 (песочница, ваншот, контроль ИИ и спавн 74 отрядов 5 фракций) и таблица .CT v1.2. | [Boosty · 290 ₽](https://boosty.to/cd_tixo/posts/87d2e320-f915-4a81-8a54-4648a2ed4ea5) · [GitHub](https://github.com/neoru-droid/dawn-of-war-4-mod-ru) |
