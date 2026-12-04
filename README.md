@@ -9,7 +9,7 @@
 
 In-game mod menus, trainers and Cheat Engine (.CT) tables for single-player PC and Steam Deck games (Windows, Steam Deck, macOS).
 
-Mod menus, Cheat Engine (.CT) tables, starter saves and Steam patch fixes are open on GitHub, Boosty, FearLess CE and this catalog. Optional donations are welcome on Boosty (PayPal and international cards).
+Mod menus, Cheat Engine (.CT) tables, starter saves and Steam patch fixes are open on GitHub, Boosty and this catalog. Optional donations are welcome on Boosty (PayPal and international cards).
 
 **[English Catalog (neoru-droid.github.io/en)](https://neoru-droid.github.io/en/)** · **[Boosty](https://boosty.to/cd_tixo)**
 
@@ -58,7 +58,7 @@ Mod menus, Cheat Engine (.CT) tables, starter saves and Steam patch fixes are op
 
 Делаю русификаторы со шрифтами, мод-меню на русском и таблицы Cheat Engine для одиночных игр (Windows, Steam Deck и macOS).
 
-Все русификаторы, мод-меню, таблицы .CT, сохранения и фиксы под патчи Steam открыты в каталоге, на GitHub, PlayGround, Boosty и FearLess CE.
+Все русификаторы, мод-меню, таблицы .CT, сохранения и фиксы под патчи Steam открыты в каталоге, на GitHub, PlayGround и Boosty.
 
 **[Каталог с поиском (neoru-droid.github.io)](https://neoru-droid.github.io/)** · **[Boosty](https://boosty.to/cd_tixo)** · **[Руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)**
 
