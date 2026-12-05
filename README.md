@@ -11,12 +11,13 @@ In-game mod menus, trainers and Cheat Engine (.CT) tables for single-player PC a
 
 Mod menus, Cheat Engine (.CT) tables, starter saves and Steam patch fixes are open on GitHub, Boosty and this catalog. Optional donations are welcome on Boosty (PayPal and international cards).
 
-**[English Catalog (neoru-droid.github.io/en)](https://neoru-droid.github.io/en/)** · **[Boosty](https://boosty.to/cd_tixo)**
+**[English Catalog (neoru-droid.github.io/en)](https://neoru-droid.github.io/en/)** · **[Telegram](https://t.me/neoru_droid)** · **[Boosty](https://boosty.to/cd_tixo)**
 
 ## Mod Menus & Cheat Engine Tables
 
 | Game (demo & files) | What is inside | Links |
 | --- | --- | --- |
+| **[Thief: The Dark Project Remastered](https://neoru-droid.github.io/en/games/thief-remastered/)** | Garrett's Stash in-game mod menu (+24 tools) and standalone Cheat Engine .CT table (+17) with 0% shadow, full quiver spawner, free shop, and 3 teleport beacons. | [GitHub](https://github.com/neoru-droid/thief-remastered-mod) · [Boosty](https://boosty.to/cd_tixo/posts/dbe332a7-cc30-4a99-807e-0db97b700c33) |
 | **[Mewgenics](https://neoru-droid.github.io/en/games/mewgenics/)** | Dr. Beanies' Live Lab overlay and Cheat Engine table: God Mode, one-hit kill, secret strays, 3-Vat inbreeding forecast, and Reanimator. | [GitHub](https://github.com/neoru-droid/mewgenics-mod-ru) · [Boosty](https://boosty.to/cd_tixo/posts/8fb89d6d-0b76-487c-90c8-7f8bb467784e) |
 | **[Graveyard Keeper 2](https://neoru-droid.github.io/en/games/graveyard-keeper-2/)** | Keeper's Folio overlay: loot and tech orb magnet, fast sleep, Alchemy Grimoire with rune filters, save backup slots, and opt-in sandbox. | [GitHub](https://github.com/neoru-droid/graveyard-keeper-2-mod-ru) · [Boosty](https://boosty.to/cd_tixo/posts/f7be0eaf-ac69-4626-95be-290de67a2ec6) |
 | **[Orion Blue](https://neoru-droid.github.io/en/games/orion-blue/)** | Orion Captain's Log: no line snap, item and fish spawner, villager favorite gifts guide, and fleet unlocks, plus a .CT table and save. | [GitHub](https://github.com/neoru-droid/orion-blue-mod-ru) · [Boosty](https://boosty.to/cd_tixo/posts/ad442812-8987-4198-af5e-2f5c529e1e7c) |
@@ -60,13 +61,13 @@ Mod menus, Cheat Engine (.CT) tables, starter saves and Steam patch fixes are op
 
 Все русификаторы, мод-меню, таблицы .CT, сохранения и фиксы под патчи Steam открыты в каталоге, на GitHub, PlayGround и Boosty.
 
-**[Каталог с поиском (neoru-droid.github.io)](https://neoru-droid.github.io/)** · **[Boosty](https://boosty.to/cd_tixo)** · **[Руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)**
+**[Каталог с поиском (neoru-droid.github.io)](https://neoru-droid.github.io/)** · **[Telegram-канал](https://t.me/neoru_droid)** · **[Boosty](https://boosty.to/cd_tixo)** · **[Руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)**
 
 ## Русификаторы
 
 | Игра (демо и файлы) | Что внутри | Ссылки |
 | --- | --- | --- |
-| **[Thief: The Dark Project Remastered](https://neoru-droid.github.io/games/thief-remastered/)** | Обе кампании целиком (Thief Gold и «Тусклое зеркало») плюс музей «Хранилище»: весь текст, рукописные шрифты свитков, компактные субтитры и все карты миссий. | [GitHub](https://github.com/neoru-droid/thief-remastered-ru) · [Boosty](https://boosty.to/cd_tixo/posts/dbe332a7-cc30-4a99-807e-0db97b700c33) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3850479662) |
+| **[Thief: The Dark Project Remastered](https://neoru-droid.github.io/games/thief-remastered/)** | Полный перевод Thief Gold, «Тусклого зеркала», «Хранилища» и кампании The Black Parade, плюс отдельное мод-меню «Тайник Гарретта» и таблица .CT. | [GitHub](https://github.com/neoru-droid/thief-remastered-ru) · [Boosty](https://boosty.to/cd_tixo/posts/dbe332a7-cc30-4a99-807e-0db97b700c33) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3850479662) |
 | **[Rage in Peace](https://neoru-droid.github.io/games/rage-in-peace/)** | Сюжет, досье Тимми, карта глав, субтитры и меню на русском, плюс перерисованные логотип Т.Р.А.Г.И.К. и штамп ПОГИБ. | [GitHub](https://github.com/neoru-droid/rage-in-peace-ru) |
 | **[Am I Nima](https://neoru-droid.github.io/games/am-i-nima/)** | Полный русский перевод текста, дневника, вывесок и кодового замка. Отдельно доступны мод-меню «Тетрадь Нимы», таблица .CT и сохранение. | [GitHub](https://github.com/neoru-droid/am-i-nima-ru) · [Boosty](https://boosty.to/cd_tixo/posts/25f39e62-086d-4c31-813b-a7b02dbb4323) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3847378430) |
 | **[HARMA](https://neoru-droid.github.io/games/harma/)** | Полный русский перевод сюжета, интерфейса и спрайтов кнопок. Отдельно доступны мод-меню «Кодекс Хармы», таблица .CT и сохранение. | [GitHub](https://github.com/neoru-droid/harma-ru) · [Boosty](https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3846639642) |
