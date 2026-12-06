@@ -11,13 +11,13 @@ In-game mod menus, trainers and Cheat Engine (.CT) tables for single-player PC a
 
 Mod menus, Cheat Engine (.CT) tables, starter saves and Steam patch fixes are open on GitHub, Boosty and this catalog. Optional donations are welcome on Boosty (PayPal and international cards).
 
-**[English Catalog (neoru-droid.github.io/en)](https://neoru-droid.github.io/en/)** · **[Boosty](https://boosty.to/cd_tixo)**
+**[English Catalog (neoru-droid.github.io/en)](https://neoru-droid.github.io/en/)** · **[Telegram](https://t.me/neoru_droid)** · **[Boosty](https://boosty.to/cd_tixo)**
 
 ## Mod Menus & Cheat Engine Tables
 
 | Game (demo & files) | What is inside | Links |
 | --- | --- | --- |
-| **[Probably Stolen](https://neoru-droid.github.io/en/games/probably-stolen/)** | Pawn Terminal: live deal X-Ray visor, item workbench, 507-item catalog with sprites, VIP client director, and 35 Wild upgrades, plus Rich Start save. | [GitHub](https://github.com/neoru-droid/probably-stolen-mod-ru) · [Boosty](https://boosty.to/cd_tixo/posts/24e80506-871d-4223-887a-0b25a9d9389a) |
+| **[Probably Stolen](https://neoru-droid.github.io/en/games/probably-stolen/)** | Pawn Terminal: live deal X-Ray visor, item workbench, 507-item catalog, and 35 Wild upgrades, plus Cheat Engine table (+18) and save. | [GitHub](https://github.com/neoru-droid/probably-stolen-mod-ru) · [Boosty](https://boosty.to/cd_tixo/posts/24e80506-871d-4223-887a-0b25a9d9389a) |
 | **[Thief: The Dark Project Remastered](https://neoru-droid.github.io/en/games/thief-remastered/)** | Garrett's Stash in-game mod menu (+24 tools) and standalone Cheat Engine .CT table (+17) with 0% shadow, full quiver spawner, free shop, and 3 teleport beacons. | [GitHub](https://github.com/neoru-droid/thief-remastered-mod) · [Boosty](https://boosty.to/cd_tixo/posts/dbe332a7-cc30-4a99-807e-0db97b700c33) |
 | **[Mewgenics](https://neoru-droid.github.io/en/games/mewgenics/)** | Dr. Beanies' Live Lab overlay and Cheat Engine table: God Mode, one-hit kill, secret strays, 3-Vat inbreeding forecast, and Reanimator. | [GitHub](https://github.com/neoru-droid/mewgenics-mod-ru) · [Boosty](https://boosty.to/cd_tixo/posts/8fb89d6d-0b76-487c-90c8-7f8bb467784e) |
 | **[Graveyard Keeper 2](https://neoru-droid.github.io/en/games/graveyard-keeper-2/)** | Keeper's Folio overlay: loot and tech orb magnet, fast sleep, Alchemy Grimoire with rune filters, save backup slots, and opt-in sandbox. | [GitHub](https://github.com/neoru-droid/graveyard-keeper-2-mod-ru) · [Boosty](https://boosty.to/cd_tixo/posts/f7be0eaf-ac69-4626-95be-290de67a2ec6) |
@@ -39,7 +39,7 @@ Mod menus, Cheat Engine (.CT) tables, starter saves and Steam patch fixes are op
 
 Все русификаторы, мод-меню, таблицы .CT, сохранения и фиксы под патчи Steam открыты в каталоге, на GitHub, PlayGround и Boosty.
 
-**[Каталог с поиском (neoru-droid.github.io)](https://neoru-droid.github.io)** · **[Boosty](https://boosty.to/cd_tixo)** · **[Руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)**
+**[Каталог с поиском (neoru-droid.github.io)](https://neoru-droid.github.io/)** · **[Telegram-канал](https://t.me/neoru_droid)** · **[Boosty](https://boosty.to/cd_tixo)** · **[Руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)**
 
 ## Русификаторы
 
@@ -62,7 +62,7 @@ Mod menus, Cheat Engine (.CT) tables, starter saves and Steam patch fixes are op
 
 | Игра (демо и файлы) | Что внутри | Ссылки |
 | --- | --- | --- |
-| **[Probably Stolen](https://neoru-droid.github.io/games/probably-stolen/)** | «Терминал Скупщика»: живой X-Ray визор сделок, верстак предметов, каталог 507 вещей с иконками, призыв VIP и 35 апгрейдов Wild. Плюс сохранение. | [GitHub](https://github.com/neoru-droid/probably-stolen-mod-ru) · [Boosty](https://boosty.to/cd_tixo/posts/24e80506-871d-4223-887a-0b25a9d9389a) |
+| **[Probably Stolen](https://neoru-droid.github.io/games/probably-stolen/)** | «Терминал Скупщика»: X-Ray визор сделок, верстак, каталог 507 вещей и 35 апгрейдов Wild. Плюс таблица .CT (+18) и сейв. | [GitHub](https://github.com/neoru-droid/probably-stolen-mod-ru) · [Boosty](https://boosty.to/cd_tixo/posts/24e80506-871d-4223-887a-0b25a9d9389a) |
 | **[Mewgenics](https://neoru-droid.github.io/games/mewgenics/)** | «Лаборатория доктора Бини» и таблица Cheat Engine: спавн секретных котов, бессмертие, ваншот, колбы расчёта инбридинга и Реаниматор. | [GitHub](https://github.com/neoru-droid/mewgenics-mod-ru) · [Boosty](https://boosty.to/cd_tixo/posts/8fb89d6d-0b76-487c-90c8-7f8bb467784e) |
 | **[Graveyard Keeper 2](https://neoru-droid.github.io/games/graveyard-keeper-2/)** | «Фолиант Хранителя»: магнит лута и сфер, быстрый сон, Гримуар алхимии с фильтром рун, слоты бэкапа сейвов и режим песочницы. | [GitHub](https://github.com/neoru-droid/graveyard-keeper-2-mod-ru) · [Boosty](https://boosty.to/cd_tixo/posts/f7be0eaf-ac69-4626-95be-290de67a2ec6) |
 | **[Orion Blue](https://neoru-droid.github.io/games/orion-blue/)** | «Бортовой журнал Ориона»: рыбалка без обрыва, каталог предметов и рыб, шпаргалка подарков для жителей и открытие флота. Плюс .CT и сейв. | [GitHub](https://github.com/neoru-droid/orion-blue-mod-ru) · [Boosty](https://boosty.to/cd_tixo/posts/ad442812-8987-4198-af5e-2f5c529e1e7c) |
