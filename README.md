@@ -5,7 +5,7 @@
 
 # neoru-droid
 
-[Русский ↓](#ru)
+[Русский ↓](#user-content-ru)
 
 In-game mod menus, trainers and Cheat Engine (.CT) tables for single-player PC and Steam Deck games (Windows, Steam Deck, macOS).
 
@@ -37,7 +37,7 @@ Mod menus, Cheat Engine (.CT) tables, starter saves and Steam patch fixes are op
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 Делаю русификаторы со шрифтами, мод-меню на русском и таблицы Cheat Engine для одиночных игр (Windows, Steam Deck и macOS).
 
