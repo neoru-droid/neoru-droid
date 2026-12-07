@@ -9,7 +9,7 @@
 
 In-game mod menus, trainers and Cheat Engine (.CT) tables for single-player PC and Steam Deck games (Windows, Steam Deck, macOS).
 
-Mod menus, Cheat Engine (.CT) tables, starter saves and Steam patch fixes are open on Boosty, GitHub and this catalog. Optional donations are welcome on Boosty (PayPal and international cards).
+Mod menus, Cheat Engine (.CT) tables, starter saves and Steam patch fixes are open on Boosty, GitHub and this catalog. Optional support is welcome on Boosty.
 
 **[English Catalog (neoru-droid.github.io/en)](https://neoru-droid.github.io/en/)** · **[Boosty](https://boosty.to/cd_tixo)**
 
@@ -17,6 +17,7 @@ Mod menus, Cheat Engine (.CT) tables, starter saves and Steam patch fixes are op
 
 | Game (demo & files) | What is inside | Links |
 | --- | --- | --- |
+| **[Melvor Idle 2: A RuneScape Adventure](https://neoru-droid.github.io/en/games/melvor-idle-2/)** | Runic Master's Chest in-game mod menu (+22, EN / RU), bilingual Cheat Engine .CT tables (+16), and 2-profile Save Pack for Melvor Idle 2 v0.11.7-alpha. | [Demo & files](https://neoru-droid.github.io/en/games/melvor-idle-2/) · [GitHub](https://github.com/neoru-droid/melvor-idle-2-mod-ru) |
 | **[Dirt Town](https://neoru-droid.github.io/en/games/dirt-town/)** | Foreman's Deck clipboard: Valley beacons, all-23 vehicle spawner, live kN rimpull gauge, weather, ledger, .CT table, and starter save. | [Demo & files](https://neoru-droid.github.io/en/games/dirt-town/) · [GitHub](https://github.com/neoru-droid/dirt-town-mod-ru) |
 | **[Dumpster Gang](https://neoru-droid.github.io/en/games/dumpster-gang/)** | Polie's Heist Board: live Catcher attention dial, stealth, solo heavy carry, 6-hat wardrobe, .CT table (+10), and Free Start save. | [Demo & files](https://neoru-droid.github.io/en/games/dumpster-gang/) · [GitHub](https://github.com/neoru-droid/dumpster-gang-mod-ru) |
 | **[Hollow Knight: Silksong](https://neoru-droid.github.io/en/games/hollow-knight-silksong/)** | Weaver's Tablet: Silk Anchor boss retries, live Boss Mini-HUD, benchless 9-Crest & 65-Tool Wheel, 12 Bellways Atlas, +18 .CT, and Act 1 Save. | [Demo & files](https://neoru-droid.github.io/en/games/hollow-knight-silksong/) · [GitHub](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru) |
@@ -49,6 +50,7 @@ Mod menus, Cheat Engine (.CT) tables, starter saves and Steam patch fixes are op
 
 | Игра (демо и файлы) | Что внутри | Ссылки |
 | --- | --- | --- |
+| **[Melvor Idle 2: A RuneScape Adventure](https://neoru-droid.github.io/games/melvor-idle-2/)** | Полный русский перевод игры, внутриигровое мод-меню «Рунная Шкатулка Мастера» (+22), таблица .CT (+16) и 2 сохранения под 0.11.7-alpha. | [Демо и файлы](https://neoru-droid.github.io/games/melvor-idle-2/) · [GitHub](https://github.com/neoru-droid/melvor-idle-2-ru) |
 | **[Thief: The Dark Project Remastered](https://neoru-droid.github.io/games/thief-remastered/)** | Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.1, озвучка WebCool/Dark Fate, мод-меню и .CT. | [Демо и файлы](https://neoru-droid.github.io/games/thief-remastered/) · [GitHub](https://github.com/neoru-droid/thief-remastered-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3850479662) |
 | **[Rage in Peace](https://neoru-droid.github.io/games/rage-in-peace/)** | Сюжет, досье Тимми, карта глав, субтитры и меню на русском, плюс перерисованные логотип Т.Р.А.Г.И.К. и штамп ПОГИБ. | [Демо и файлы](https://neoru-droid.github.io/games/rage-in-peace/) · [GitHub](https://github.com/neoru-droid/rage-in-peace-ru) |
 | **[Am I Nima](https://neoru-droid.github.io/games/am-i-nima/)** | Полный русский перевод текста, дневника, вывесок и кодового замка. Отдельно доступны мод-меню «Тетрадь Нимы», таблица .CT и сохранение. | [Демо и файлы](https://neoru-droid.github.io/games/am-i-nima/) · [GitHub](https://github.com/neoru-droid/am-i-nima-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3847378430) |
