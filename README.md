@@ -17,6 +17,7 @@ Mod menus, Cheat Engine (.CT) tables, starter saves and Steam patch fixes are op
 
 | Game (demo & files) | What is inside | Links |
 | --- | --- | --- |
+| **[Lost Bitcoin](https://neoru-droid.github.io/en/games/lost-bitcoin/)** | CRT Prospector Crypto-Scanner: live Bitcoin stick & safe radar, teleports, furnace x10, 134 upgrades, factory x8, .CT (+14), starter save. | [Demo & files](https://neoru-droid.github.io/en/games/lost-bitcoin/) · [GitHub](https://github.com/neoru-droid/lost-bitcoin-mod-ru) |
 | **[Melvor Idle 2: A RuneScape Adventure](https://neoru-droid.github.io/en/games/melvor-idle-2/)** | Runic Master's Chest in-game mod menu (+22, EN / RU), bilingual Cheat Engine .CT tables (+16), and 2-profile Save Pack for Melvor Idle 2 v0.11.7-alpha. | [Demo & files](https://neoru-droid.github.io/en/games/melvor-idle-2/) · [GitHub](https://github.com/neoru-droid/melvor-idle-2-mod-ru) |
 | **[Dirt Town](https://neoru-droid.github.io/en/games/dirt-town/)** | Foreman's Deck clipboard: Valley beacons, all-23 vehicle spawner, live kN rimpull gauge, weather, ledger, .CT table, and starter save. | [Demo & files](https://neoru-droid.github.io/en/games/dirt-town/) · [GitHub](https://github.com/neoru-droid/dirt-town-mod-ru) |
 | **[Dumpster Gang](https://neoru-droid.github.io/en/games/dumpster-gang/)** | Polie's Heist Board: live Catcher attention dial, stealth, solo heavy carry, 6-hat wardrobe, .CT table (+10), and Free Start save. | [Demo & files](https://neoru-droid.github.io/en/games/dumpster-gang/) · [GitHub](https://github.com/neoru-droid/dumpster-gang-mod-ru) |
@@ -68,6 +69,7 @@ Mod menus, Cheat Engine (.CT) tables, starter saves and Steam patch fixes are op
 
 | Игра (демо и файлы) | Что внутри | Ссылки |
 | --- | --- | --- |
+| **[Lost Bitcoin](https://neoru-droid.github.io/games/lost-bitcoin/)** | ЭЛТ-прибор «Крипто-сканер»: живой радар Биткоин-флешки и сейфов, телепорт, печь x10, 134 улучшения, фабрика x8, таблица .CT (+14) и сейв. | [Демо и файлы](https://neoru-droid.github.io/games/lost-bitcoin/) · [GitHub](https://github.com/neoru-droid/lost-bitcoin-mod-ru) |
 | **[Dirt Town](https://neoru-droid.github.io/games/dirt-town/)** | Планшет «Пульт прораба»: карта маяков Долины, спавнер 23 машин с фото, манометр тяги в кН, погода, касса, .CT и стартовый сейв. | [Демо и файлы](https://neoru-droid.github.io/games/dirt-town/) · [GitHub](https://github.com/neoru-droid/dirt-town-mod-ru) |
 | **[Dumpster Gang](https://neoru-droid.github.io/games/dumpster-gang/)** | Планшет-досье Поли: шкала тревоги Ловца, невидимка, соло-сила переноски, гардероб шляп, таблица .CT (+10) и сейв «Свободный старт». | [Демо и файлы](https://neoru-droid.github.io/games/dumpster-gang/) · [GitHub](https://github.com/neoru-droid/dumpster-gang-mod-ru) |
 | **[Hollow Knight: Silksong](https://neoru-droid.github.io/games/hollow-knight-silksong/)** | «Скрижаль Ткача»: Шёлковый якорь для боссов без пробежек, мини-HUD, колесо 9 Знаков и 65 инструментов без скамейки, Атлас 12 путей, .CT (+18) и сейв Акта 1. | [Демо и файлы](https://neoru-droid.github.io/games/hollow-knight-silksong/) · [GitHub](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru) |
