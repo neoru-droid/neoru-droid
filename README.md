@@ -57,7 +57,7 @@ Cheat Engine (.CT) tables, starter saves and Steam patch fixes are open on Boost
 
 Русификаторы, таблицы .CT, сохранения и фиксы под патчи Steam открыты сразу в каталоге, на Boosty, GitHub, PlayGround и FearLess CE. Новые мод-меню выходят на Boosty на 7 дней раньше (150 ₽/мес), флагманы - на 14 дней (290 ₽/мес), затем открываются всем.
 
-**[Каталог с поиском (neoru-droid.github.io)](https://neoru-droid.github.io)** · **[Boosty](https://boosty.to/cd_tixo)** · **[Telegram-канал](https://t.me/neoru_droid)** · **[Руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)**
+**[Каталог с поиском (neoru-droid.github.io)](https://neoru-droid.github.io/)** · **[Boosty](https://boosty.to/cd_tixo)** · **[Telegram-канал](https://t.me/neoru_droid)** · **[Руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)**
 
 ## Сейчас в раннем доступе и флагманы
 
