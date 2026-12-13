@@ -37,7 +37,7 @@ Cheat Engine (.CT) tables, starter saves and Steam patch fixes are open on Boost
 | **[Graveyard Keeper 2](https://neoru-droid.com/en/games/graveyard-keeper-2/)** | Keeper's Folio overlay: loot and tech orb magnet, fast sleep, Alchemy Grimoire with rune filters, save backup slots, and opt-in sandbox. | [Demo & files](https://neoru-droid.com/en/games/graveyard-keeper-2/) · [GitHub](https://github.com/neoru-droid/graveyard-keeper-2-mod-ru) |
 | **[Warhammer 40,000: Dawn of War IV](https://neoru-droid.com/en/games/dawn-of-war-4/)** | Imperium Cogitator & Necron Monolith overlay: full-squad god mode, drop bay spawner, tactical camera, AI vs AI spectator, and .CT table. | [Demo & files](https://neoru-droid.com/en/games/dawn-of-war-4/) · [GitHub](https://github.com/neoru-droid/dawn-of-war-4-mod-ru) |
 | **[Transport Fever 3](https://neoru-droid.com/en/games/transport-fever-3/)** | Lua mods: Dispatcher Console, Map Builder, and All Eras (1850-2050) for Windows, Steam Deck, and macOS, plus a Cheat Engine .CT table. | [Demo & files](https://neoru-droid.com/en/games/transport-fever-3/) · [GitHub](https://github.com/neoru-droid/transport-fever-3-mod-ru) |
-| **[Grand Theft Auto VI](https://neoru-droid.com/en/games/gta-6/)** | v2.2.1 suite for LarpCity 1.3.1, Neo, Clancy 1.7.8, Darner & Vodka: Mod Menu, Chaos Mod (52 effects), Launcher, and .CT. | [Demo & files](https://neoru-droid.com/en/games/gta-6/) |
+| **[Grand Theft Auto VI](https://neoru-droid.com/en/games/gta-6/)** | v2.3 suite for LarpCity 1.3.1, Neo, Clancy 1.8.3, Darner & Vodka 0.7.0: Mod Menu, Chaos Mod (52 effects), Launcher, and .CT. | [Demo & files](https://neoru-droid.com/en/games/gta-6/) |
 
 ## Mod Menus & Cheat Engine Tables
 
@@ -90,7 +90,7 @@ Cheat Engine (.CT) tables, starter saves and Steam patch fixes are open on Boost
 | **[Graveyard Keeper 2](https://neoru-droid.com/games/graveyard-keeper-2/)** | «Фолиант Хранителя»: магнит лута и сфер, быстрый сон, Гримуар алхимии с фильтром рун, слоты бэкапа сейвов и режим песочницы. | [Демо и файлы](https://neoru-droid.com/games/graveyard-keeper-2/) · [GitHub](https://github.com/neoru-droid/graveyard-keeper-2-mod-ru) |
 | **[Warhammer 40,000: Dawn of War IV](https://neoru-droid.com/games/dawn-of-war-4/)** | Когитатор Империума и Обелиск Некронов: бессмертие отрядов, спавн подкреплений, тактическая камера, режим «ИИ против ИИ» и таблица .CT. | [Демо и файлы](https://neoru-droid.com/games/dawn-of-war-4/) · [GitHub](https://github.com/neoru-droid/dawn-of-war-4-mod-ru) |
 | **[Transport Fever 3](https://neoru-droid.com/games/transport-fever-3/)** | Lua-моды «Пульт диспетчера», «Конструктор карты» и «Все эпохи (1850-2050)» для Windows, Steam Deck и macOS, плюс таблица .CT. | [Демо и файлы](https://neoru-droid.com/games/transport-fever-3/) · [GitHub](https://github.com/neoru-droid/transport-fever-3-mod-ru) |
-| **[Grand Theft Auto VI](https://neoru-droid.com/games/gta-6/)** | Набор v2.2.1 под LarpCity 1.3.1, Neo, Clancy 1.7.8, Darner и Vodka: мод-меню, Chaos Mod (52 эффекта), лаунчер и .CT. | [Демо и файлы](https://neoru-droid.com/games/gta-6/) |
+| **[Grand Theft Auto VI](https://neoru-droid.com/games/gta-6/)** | Набор v2.3 под LarpCity 1.3.1, Neo, Clancy 1.8.3, Darner и Vodka 0.7.0: мод-меню, Chaos Mod (52 эффекта), лаунчер и .CT. | [Демо и файлы](https://neoru-droid.com/games/gta-6/) |
 
 ## Русификаторы
 
