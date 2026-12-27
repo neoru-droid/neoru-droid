@@ -1,162 +1,226 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="media/header-mobile.png">
-  <img src="media/header-wide.png" alt="neoru-droid - русификаторы и мод-меню">
-</picture>
+<picture><source media="(max-width: 542px), (min-width: 768px) and (max-width: 830px)" srcset="media/bridge-phone.webp"><img src="media/bridge.webp" width="100%" alt="neoru-droid · Hello, traveler! Привет, путник!"></picture>
 
-# neoru-droid
+<p align="center"><a href="https://neoru-droid.com/en/"><picture><source media="(max-width: 542px), (min-width: 768px) and (max-width: 830px)" srcset="media/go-en-phone.png"><img src="media/go-en.png" width="49%" alt="EN · Browse games"></picture></a> <a href="https://neoru-droid.com/"><picture><source media="(max-width: 542px), (min-width: 768px) and (max-width: 830px)" srcset="media/go-ru-phone.png"><img src="media/go-ru.png" width="49%" alt="RU · Найти игру"></picture></a></p>
 
-[Русский ↓](#user-content-ru)
+<p align="center"><a href="https://neoru-droid.com/games/attack-on-titan-3/#free-download" title="Attack on Titan 3 / A.O.T. 3 · Бесплатный русификатор"><picture><source media="(max-width: 576px), (min-width: 768px) and (max-width: 895px)" srcset="media/daily-ru-narrow.webp"><img src="media/daily-ru.webp" width="49%" alt="Attack on Titan 3 / A.O.T. 3 · Бесплатный русификатор"></picture></a> <a href="https://neoru-droid.com/games/no-asteroids/#download-box" title="No Asteroids · Бесплатное мод-меню"><picture><source media="(max-width: 576px), (min-width: 768px) and (max-width: 895px)" srcset="media/daily-mod-narrow.webp"><img src="media/daily-mod.webp" width="49%" alt="No Asteroids · Бесплатное мод-меню"></picture></a><br>
+<a href="https://neoru-droid.com/games/gothic-1-remake/#public-edition" title="Gothic 1 Remake · Бесплатная таблица Cheat Engine"><picture><source media="(max-width: 576px), (min-width: 768px) and (max-width: 895px)" srcset="media/daily-ct-narrow.webp"><img src="media/daily-ct.webp" width="49%" alt="Gothic 1 Remake · Бесплатная таблица Cheat Engine"></picture></a> <a href="https://neoru-droid.com/games/tainted-grail-foa/#paired-mod" title="Tainted Grail: The Fall of Avalon · Ранний доступ к мод-меню на Boosty"><picture><source media="(max-width: 576px), (min-width: 768px) and (max-width: 895px)" srcset="media/daily-early-narrow.webp"><img src="media/daily-early.webp" width="49%" alt="Tainted Grail: The Fall of Avalon · Ранний доступ к мод-меню на Boosty"></picture></a></p>
 
-In-game mod menus, trainers and Cheat Engine (.CT) tables for single-player PC and Steam Deck games (Windows, Steam Deck, macOS).
+<details>
+<summary><strong>EN</strong> · Mods, .CT files & guides</summary>
 
-Cheat Engine (.CT) tables, starter saves and Steam patch fixes are open on Boosty, GitHub, FearLess CE and this catalog. New mod menus launch in Early Access on Boosty (14 days at 150 RUB / ~$2, flagships 30 days at 290 RUB / ~$3.8), then open to everyone.
+[English catalog](https://neoru-droid.com/en/) · [Guides](https://neoru-droid.com/en/guides/) · [Security & VirusTotal](https://neoru-droid.com/en/security/) · [Early access](https://neoru-droid.com/en/#order-game)
 
-**[English Catalog (neoru-droid.com/en)](https://neoru-droid.com/en/)** · **[Guides](https://neoru-droid.com/en/guides/)** · **[Security & VirusTotal](https://neoru-droid.com/en/security/)** · **[Boosty](https://boosty.to/cd_tixo)**
+<details>
+<summary><strong>0 ... F</strong> · 12</summary>
 
-## Early Access & Flagships
+- **[10 Million Pixels](https://neoru-droid.com/en/games/10-million-pixels/)** · [GitHub](https://github.com/neoru-droid/10-million-pixels-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41806)
+- **[9 Kings](https://neoru-droid.com/en/games/9-kings/)** · [GitHub](https://github.com/neoru-droid/9-kings-mod-ru)
+- **[Abyssal Lapidary](https://neoru-droid.com/en/games/abyssal-lapidary/)** · [GitHub](https://github.com/neoru-droid/abyssal-lapidary-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41777)
+- **[Attack on Titan 3 / A.O.T. 3](https://neoru-droid.com/en/games/attack-on-titan-3/)** · [GitHub](https://github.com/neoru-droid/attack-on-titan-3-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41764&p=474129#p474129) · Early access
+- **[Cairn](https://neoru-droid.com/en/games/cairn/)** · [GitHub](https://github.com/neoru-droid/cairn-mod-ru) · Early access
+- **[Cult of the Lamb](https://neoru-droid.com/en/games/cult-of-the-lamb/)** · [GitHub](https://github.com/neoru-droid/cult-of-the-lamb-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34583&p=474318#p474318)
+- **[Defilade](https://neoru-droid.com/en/games/defilade/)** · [GitHub](https://github.com/neoru-droid/defilade-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41753&p=474677#p474677) · Early access
+- **[Dirt Town](https://neoru-droid.com/en/games/dirt-town/)** · [GitHub](https://github.com/neoru-droid/dirt-town-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?p=474151#p474151)
+- **[Drink the Ocean](https://neoru-droid.com/en/games/drink-the-ocean/)** · [GitHub](https://github.com/neoru-droid/drink-the-ocean-mod-ru) · Early access
+- **[Drunken Goddess Reflux](https://neoru-droid.com/en/games/drunken-goddess-reflux/)** · [GitHub](https://github.com/neoru-droid/drunken-goddess-reflux-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41785)
+- **[Dumpster Gang](https://neoru-droid.com/en/games/dumpster-gang/)** · [GitHub](https://github.com/neoru-droid/dumpster-gang-mod-ru)
+- **[FINAL FANTASY RESONANCE](https://neoru-droid.com/en/games/final-fantasy-resonance/)** · [GitHub](https://github.com/neoru-droid/final-fantasy-resonance-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41226&p=474335#p474335)
 
-| Game (demo & files) | What is inside | Links |
-| --- | --- | --- |
-| **[The Witcher 3: Wild Hunt - Remastered](https://neoru-droid.com/en/games/witcher-3-remastered/)** | Wolf Codex mod menu (EN/RU) for The Witcher 3 Remastered v5.02 DX12 with no Script Merger: 4,095-item live spawner, teleports, 10 weathers, save backup, and free .CT (+11). · mod menu EA until 14.01 | [Demo & files](https://neoru-droid.com/en/games/witcher-3-remastered/) · [GitHub](https://github.com/neoru-droid/witcher-3-remastered-mod-ru) |
-| **[The Elder Scrolls V: Skyrim Special Edition](https://neoru-droid.com/en/games/skyrim-se/)** | Word Wall Tablet mod menu (EN/RU) for Skyrim SE 1.7.104 with no SKSE: live 4,096+ memory spawner, 14 teleports, weather, 18 skills, Save Vault, and free .CT (+15). · mod menu EA until 14.01 | [Demo & files](https://neoru-droid.com/en/games/skyrim-se/) · [GitHub](https://github.com/neoru-droid/skyrim-se-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=29028&p=474593#p474593) |
-| **[Gothic 1 Remake](https://neoru-droid.com/en/games/gothic-1-remake/)** | Colony Tablet mod menu (EN/RU): live HP/MP bars, 47-item spawner with search, 24h Colony Dial, bookmark and camp runes, save backup, and free .CT (+11). · mod menu EA until 14.01 | [Demo & files](https://neoru-droid.com/en/games/gothic-1-remake/) · [GitHub](https://github.com/neoru-droid/gothic-1-remake-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=39648&p=474609#p474609) |
-| **[Heroes of Might and Magic: Olden Era](https://neoru-droid.com/en/games/homm-olden-era/)** | Commander's Codex mod menu (RU/EN): 8 resources, 7-slot army builder (155 units), 320 artifacts, 24 sets, magic, laws, reversible .CT (+18), and Temple save. · mod menu EA until 13.01 | [Demo & files](https://neoru-droid.com/en/games/homm-olden-era/) · [GitHub](https://github.com/neoru-droid/homm-olden-era-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41700&p=474583#p474583) |
-| **[Hades II](https://neoru-droid.com/en/games/hades-2/)** | Hecate's Grimoire mod-menu (Circle of 12 Olympus gods, boon forge, Next Door Reward director, Chronos scale, Arcana, Aspects) and .CT (+15) for 1.0. · mod menu EA until 12.01 | [Demo & files](https://neoru-droid.com/en/games/hades-2/) · [GitHub](https://github.com/neoru-droid/hades-2-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=29092&p=474417#p474417) |
-| **[Attack on Titan 3 / A.O.T. 3](https://neoru-droid.com/en/games/attack-on-titan-3/)** | Survey Corps Field Folio Mod Menu v1.3.1 and reversible .CT (+38) v1.7 for Attack on Titan 3 / A.O.T. 3 (Steam build 26917873). · mod menu EA until 12.01 | [Demo & files](https://neoru-droid.com/en/games/attack-on-titan-3/) · [GitHub](https://github.com/neoru-droid/attack-on-titan-3-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41764&p=474129#p474129) |
-| **[Valheim](https://neoru-droid.com/en/games/valheim/)** | Runic Shield of Valhalla mod menu and reversible .CT (+20) for 1.0.32 (Deep North): Vegvisir compass, 909-item spawner & all 7 boss powers. · mod menu EA until 11.01 | [Demo & files](https://neoru-droid.com/en/games/valheim/) · [GitHub](https://github.com/neoru-droid/valheim-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=22128&p=474314#p474314) |
-| **[Tainted Grail: The Fall of Avalon](https://neoru-droid.com/en/games/tainted-grail-foa/)** | Avalon Chronicle field tome and reversible .CT (+46) for build 26288436: Wyrdness Astrolabe, 3,000+ item spawner & Sarras DLC. · mod menu EA until 10.01 | [Demo & files](https://neoru-droid.com/en/games/tainted-grail-foa/) · [GitHub](https://github.com/neoru-droid/tainted-grail-foa-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=39344&p=474294#p474294) |
-| **[Schedule I](https://neoru-droid.com/en/games/schedule-i/)** | Hyland Lab Stash Case and reversible .CT (+16) for v0.4.7f12: $0 shops, stealth, 60x grow & instant lab. · mod menu EA until 10.01 | [Demo & files](https://neoru-droid.com/en/games/schedule-i/) · [GitHub](https://github.com/neoru-droid/schedule-i-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34386&p=474344#p474344) |
-| **[Hollow Knight: Silksong](https://neoru-droid.com/en/games/hollow-knight-silksong/)** | Weaver's Tablet for Sea of Sorrow: Silk Anchor, Boss Mini-HUD, 11 Crests & 70 Tools, Bellways + Bay Atlas, +18 .CT v1.1, and Act 1 Save. · mod menu EA until 15.01 | [Demo & files](https://neoru-droid.com/en/games/hollow-knight-silksong/) · [GitHub](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=36400&p=474231#p474231) |
-| **[Probably Stolen](https://neoru-droid.com/en/games/probably-stolen/)** | Pawn Ledger v2.0: leather-bound folio with live X-Ray visor, Ruined Machines 1.0.1.5, Reactor 36/36, Gunsmith Lab, Exchange, 6/6 lottery, 611-item catalog, and +20 .CT. · mod menu EA until 16.01 | [Demo & files](https://neoru-droid.com/en/games/probably-stolen/) · [GitHub](https://github.com/neoru-droid/probably-stolen-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41291&p=474749#p474749) |
-| **[Warhammer 40,000: Dawn of War IV](https://neoru-droid.com/en/games/dawn-of-war-4/)** | Cogitator v3.0: 4 native faction themes, 1-click 74-portrait Full Codex, Squad Forge, Stratagem Arsenal, Hero Cap x99, Enemy Jammer & free .CT v3.0. · mod menu EA until 17.01 | [Demo & files](https://neoru-droid.com/en/games/dawn-of-war-4/) · [GitHub](https://github.com/neoru-droid/dawn-of-war-4-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41629&p=474835#p474835) |
-| **[Drink the Ocean](https://neoru-droid.com/en/games/drink-the-ocean/)** | Bilingual Ocean Console mod menu (EN / RU) for Drink the Ocean v0.5.6: ocean level, wallet, gold bars, fleet, 5 boosts, artifact teleports, and .CT. · mod menu EA until 02.01 | [Demo & files](https://neoru-droid.com/en/games/drink-the-ocean/) · [GitHub](https://github.com/neoru-droid/drink-the-ocean-mod-ru) |
-| **[Defilade](https://neoru-droid.com/en/games/defilade/)** | Bilingual (EN / RU) HQ Console mod menu for Defilade with a 36-unit battlefield spawner, drop radar, free camera presets, combat toggles, and free standalone .CT tables. · mod menu EA until 30.12 | [Demo & files](https://neoru-droid.com/en/games/defilade/) · [GitHub](https://github.com/neoru-droid/defilade-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41753&p=474677#p474677) |
-| **[Drunken Goddess Reflux](https://neoru-droid.com/en/games/drunken-goddess-reflux/)** | Goddess Bar Tray mod-menu and free .CT (+11): live 3-glass X-Ray strip, drink swap, alcohol/TP control & keys. · mod menu EA until 20.12 | [Demo & files](https://neoru-droid.com/en/games/drunken-goddess-reflux/) · [GitHub](https://github.com/neoru-droid/drunken-goddess-reflux-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41785) |
-| **[10 Million Pixels](https://neoru-droid.com/en/games/10-million-pixels/)** | Bilingual (EN / RU) right-dock 10MP Optimeter mod menu with Pixel Sonar, Golden Pixel guard, Ball Lab, free .CT tables, and Slot 2 + Slot 3 saves. · mod menu EA until 20.12 | [Demo & files](https://neoru-droid.com/en/games/10-million-pixels/) · [GitHub](https://github.com/neoru-droid/10-million-pixels-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41806) |
-| **[Professor Layton and the New World of Steam](https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/)** | Bilingual (EN / RU) Professor's Field Satchel native mod-menu (Insert), reversible Cheat Engine .CT table, and portable 500-Coin Starter Save for UE 5.8. · mod menu EA until 21.12 | [Demo & files](https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/) · [GitHub](https://github.com/neoru-droid/professor-layton-new-world-of-steam-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41807) |
-| **[Zombies Aren't Real](https://neoru-droid.com/en/games/zombies-arent-real/)** | Bilingual [RU / EN] AC-130 Slate mod menu v3.0 (Steam 0.46.6): 13 cities unlocked, disaster physics, siege mode, 5 presets, and free CE 7.4+ .CT. · mod menu EA until 30.12 | [Demo & files](https://neoru-droid.com/en/games/zombies-arent-real/) · [GitHub](https://github.com/neoru-droid/zombies-arent-real-trainer-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41817) |
-| **[Path of Exile 2](https://neoru-droid.com/en/poe2/)** | Exile's Grimoire (EN / RU): free Read-Only overlay & web planner with 10 starter builds, 4,916-node passive tree, Acts 1-6 tracker, Ctrl+C appraiser, and .build export. | [Demo & files](https://neoru-droid.com/en/poe2/) · [GitHub](https://github.com/neoru-droid/poe2-copilot) |
-| **[FINAL FANTASY RESONANCE](https://neoru-droid.com/en/games/final-fantasy-resonance/)** | Resonance Crystal Tablet mod-menu (+22, battle dock, live EN/RU), Cheat Engine tables (+14), 2 Chapter 1 starter saves, and Russian patch. | [Demo & files](https://neoru-droid.com/en/games/final-fantasy-resonance/) · [GitHub](https://github.com/neoru-droid/final-fantasy-resonance-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41226&p=474335#p474335) |
-| **[Cult of the Lamb](https://neoru-droid.com/en/games/cult-of-the-lamb/)** | Cult Codex Tarot Spread & Ritual Wheel: dual Doctrines, Bishop summoner, blueprints, freeze day, 250+ item arsenal, .CT table, and Day-1 Save. | [Demo & files](https://neoru-droid.com/en/games/cult-of-the-lamb/) · [GitHub](https://github.com/neoru-droid/cult-of-the-lamb-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34583&p=474318#p474318) |
-| **[Thief: The Dark Project Remastered](https://neoru-droid.com/en/games/thief-remastered/)** | Garrett's Stash in-game mod menu (+24 tools) and standalone Cheat Engine .CT table (+17) with 0% shadow, full quiver spawner, free shop, and 3 teleport beacons. | [Demo & files](https://neoru-droid.com/en/games/thief-remastered/) · [GitHub](https://github.com/neoru-droid/thief-remastered-mod) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41749&p=474329#p474329) |
-| **[Mewgenics](https://neoru-droid.com/en/games/mewgenics/)** | Dr. Beanies' Live Lab overlay and Cheat Engine table: God Mode, one-hit kill, secret strays, 3-Vat inbreeding forecast, and Reanimator. | [Demo & files](https://neoru-droid.com/en/games/mewgenics/) · [GitHub](https://github.com/neoru-droid/mewgenics-mod-ru) |
-| **[Graveyard Keeper 2](https://neoru-droid.com/en/games/graveyard-keeper-2/)** | Keeper's Folio overlay: loot and tech orb magnet, fast sleep, Alchemy Grimoire with rune filters, save backup slots, and opt-in sandbox. | [Demo & files](https://neoru-droid.com/en/games/graveyard-keeper-2/) · [GitHub](https://github.com/neoru-droid/graveyard-keeper-2-mod-ru) |
-| **[Transport Fever 3](https://neoru-droid.com/en/games/transport-fever-3/)** | Lua mods: Dispatcher Console, Map Builder, and All Eras (1850-2050) for Windows, Steam Deck, and macOS, plus a Cheat Engine .CT table. | [Demo & files](https://neoru-droid.com/en/games/transport-fever-3/) · [GitHub](https://github.com/neoru-droid/transport-fever-3-mod-ru) |
-| **[Grand Theft Auto VI](https://neoru-droid.com/en/games/gta-6/)** | Suite for 50+ GTA VI PC forks (Vodka v0.7.7 / Vodka-RDNA, LarpCity v1.4-rc.2 / Neo, Kelvaroq v0.2.0, Clancy v1.9.8, Darner, Mandy v2.0, Nerr 5.3): Mod Menu v3.3 (60Hz NoClip in interiors, Kelvaroq support, 1P/3P ADS NoSpread, native bank, aviation), Chaos Mod v3.0, Launcher, and .CT (+22). | [Demo & files](https://neoru-droid.com/en/games/gta-6/) |
+</details>
 
-## Mod Menus & Cheat Engine Tables
+<details>
+<summary><strong>G ... M</strong> · 12</summary>
 
-| Game (demo & files) | What is inside | Links |
-| --- | --- | --- |
-| **[R.E.P.O.](https://neoru-droid.com/en/games/repo/)** | Taxman Collector Terminal mod menu and reversible .CT (+17) for v0.5.4: C.A.R.T. radar, 3D ESP, 3D-icon spawner, loot magnet & 13 upgrades. | [Demo & files](https://neoru-droid.com/en/games/repo/) · [GitHub](https://github.com/neoru-droid/repo-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34163&p=474411#p474411) |
-| **[Moon Sweepers](https://neoru-droid.com/en/games/moon-sweepers/)** | LSD Field Journal overlay: orbital sector sweep, team wallet, brush, rovers, robot fleet turbo, .CT table, and $500K starter save. | [Demo & files](https://neoru-droid.com/en/games/moon-sweepers/) · [GitHub](https://github.com/neoru-droid/moon-sweepers-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41774) |
-| **[Abyssal Lapidary](https://neoru-droid.com/en/games/abyssal-lapidary/)** | Lapidary's Coffer overlay, reversible .CT table, and Day-1 Rich Start save (250,000 coins) for v1.0.4. | [Demo & files](https://neoru-droid.com/en/games/abyssal-lapidary/) · [GitHub](https://github.com/neoru-droid/abyssal-lapidary-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41777) |
-| **[Lost Bitcoin](https://neoru-droid.com/en/games/lost-bitcoin/)** | CRT Prospector Crypto-Scanner: live Bitcoin stick & safe radar, teleports, furnace x10, 134 upgrades, factory x8, .CT (+14), starter save. | [Demo & files](https://neoru-droid.com/en/games/lost-bitcoin/) · [GitHub](https://github.com/neoru-droid/lost-bitcoin-mod-ru) |
-| **[Melvor Idle 2: A RuneScape Adventure](https://neoru-droid.com/en/games/melvor-idle-2/)** | Runic Master's Chest in-game mod menu (+22, EN / RU), bilingual Cheat Engine .CT tables (+16), and 2-profile Save Pack for Melvor Idle 2 v0.11.7-alpha. | [Demo & files](https://neoru-droid.com/en/games/melvor-idle-2/) · [GitHub](https://github.com/neoru-droid/melvor-idle-2-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?p=474332#p474332) |
-| **[Dirt Town](https://neoru-droid.com/en/games/dirt-town/)** | Foreman's Deck clipboard: Valley beacons, all-23 vehicle spawner, live kN rimpull gauge, weather, ledger, .CT table, and starter save. | [Demo & files](https://neoru-droid.com/en/games/dirt-town/) · [GitHub](https://github.com/neoru-droid/dirt-town-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?p=474151#p474151) |
-| **[Dumpster Gang](https://neoru-droid.com/en/games/dumpster-gang/)** | Polie's Heist Board: live Catcher attention dial, stealth, solo heavy carry, 6-hat wardrobe, .CT table (+10), and Free Start save. | [Demo & files](https://neoru-droid.com/en/games/dumpster-gang/) · [GitHub](https://github.com/neoru-droid/dumpster-gang-mod-ru) |
-| **[Orion Blue](https://neoru-droid.com/en/games/orion-blue/)** | Orion Captain's Log: no line snap, item and fish spawner, villager favorite gifts guide, and fleet unlocks, plus a .CT table and save. | [Demo & files](https://neoru-droid.com/en/games/orion-blue/) · [GitHub](https://github.com/neoru-droid/orion-blue-mod-ru) |
-| **[GrimKeep](https://neoru-droid.com/en/games/grimkeep/)** | Dice Cup overlay: live die face editor, best ATK/DEF combo calculator, bowl presets, and item grimoire, plus a .CT table and save. | [Demo & files](https://neoru-droid.com/en/games/grimkeep/) · [GitHub](https://github.com/neoru-droid/grimkeep-mod-ru) |
-| **[SULFUR](https://neoru-droid.com/en/games/sulfur/)** | Book of the Parish for SULFUR 1.0: death loot insurance, full Cookbook, Oil Workshop, item catalog, and biome teleports, plus .CT & save. | [Demo & files](https://neoru-droid.com/en/games/sulfur/) · [GitHub](https://github.com/neoru-droid/sulfur-mod-ru) |
-| **[Warhammer Survivors](https://neoru-droid.com/en/games/warhammer-survivors/)** | Armory Cogitator for 40K & AoS: live evolution graph, DPS meter, weapon and Tarot spawner, combat modes, and paints, plus .CT & save. | [Demo & files](https://neoru-droid.com/en/games/warhammer-survivors/) · [GitHub](https://github.com/neoru-droid/warhammer-survivors-mod-ru) |
-| **[9 Kings](https://neoru-droid.com/en/games/9-kings/)** | King's Table overlay: 5x5 board Architect, Hand Deck Builder, free rerolls, army multipliers, and decrees, plus a .CT table and save. | [Demo & files](https://neoru-droid.com/en/games/9-kings/) · [GitHub](https://github.com/neoru-droid/9-kings-mod-ru) |
-| **[Slotbound](https://neoru-droid.com/en/games/slotbound/)** | Slot Mechanism mod menu: free spins, invincible base, unit rarity, and forge upgrades, plus a Cheat Engine .CT table and starter save. | [Demo & files](https://neoru-droid.com/en/games/slotbound/) · [GitHub](https://github.com/neoru-droid/slotbound-mod-ru) |
-| **[No Asteroids](https://neoru-droid.com/en/games/no-asteroids/)** | SX-19 Onboard Terminal: infinite O2 and jetpack, unlimited cargo, ship gun battery, drones, and upgrades, plus a .CT table and starter save. | [Demo & files](https://neoru-droid.com/en/games/no-asteroids/) · [GitHub](https://github.com/neoru-droid/no-asteroids-mod-ru) |
+- **[Gothic 1 Remake](https://neoru-droid.com/en/games/gothic-1-remake/)** · [GitHub](https://github.com/neoru-droid/gothic-1-remake-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=39648&p=474609#p474609) · Early access
+- **[Graveyard Keeper 2](https://neoru-droid.com/en/games/graveyard-keeper-2/)** · [GitHub](https://github.com/neoru-droid/graveyard-keeper-2-mod-ru)
+- **[GrimKeep](https://neoru-droid.com/en/games/grimkeep/)** · [GitHub](https://github.com/neoru-droid/grimkeep-mod-ru)
+- **[Hades II](https://neoru-droid.com/en/games/hades-2/)** · [GitHub](https://github.com/neoru-droid/hades-2-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=29092&p=474417#p474417) · Early access
+- **[Heroes of Might and Magic: Olden Era](https://neoru-droid.com/en/games/homm-olden-era/)** · [GitHub](https://github.com/neoru-droid/homm-olden-era-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41700&p=474583#p474583) · Early access
+- **[Hollow Knight: Silksong](https://neoru-droid.com/en/games/hollow-knight-silksong/)** · [GitHub](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=36400&p=474231#p474231) · Early access
+- **[Lost Bitcoin](https://neoru-droid.com/en/games/lost-bitcoin/)** · [GitHub](https://github.com/neoru-droid/lost-bitcoin-mod-ru)
+- **[Megabonk](https://neoru-droid.com/en/games/megabonk/)** · [GitHub](https://github.com/neoru-droid/megabonk-mod-ru) · Early access
+- **[Melvor Idle 2: A RuneScape Adventure](https://neoru-droid.com/en/games/melvor-idle-2/)** · [GitHub](https://github.com/neoru-droid/melvor-idle-2-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?p=474332#p474332)
+- **[MENACE](https://neoru-droid.com/en/games/menace/)** · [GitHub](https://github.com/neoru-droid/menace-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=38170&p=475412#p475412) · Early access
+- **[Mewgenics](https://neoru-droid.com/en/games/mewgenics/)** · [GitHub](https://github.com/neoru-droid/mewgenics-mod-ru)
+- **[Moon Sweepers](https://neoru-droid.com/en/games/moon-sweepers/)** · [GitHub](https://github.com/neoru-droid/moon-sweepers-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41774)
 
----
+</details>
 
-<a id="user-content-ru"></a>
+<details>
+<summary><strong>N ... R</strong> · 7</summary>
 
-Делаю русификаторы со шрифтами, мод-меню на русском и таблицы Cheat Engine для одиночных игр (Windows, Steam Deck и macOS).
+- **[No Asteroids](https://neoru-droid.com/en/games/no-asteroids/)** · [GitHub](https://github.com/neoru-droid/no-asteroids-mod-ru)
+- **[Orion Blue](https://neoru-droid.com/en/games/orion-blue/)** · [GitHub](https://github.com/neoru-droid/orion-blue-mod-ru)
+- **[Probably Stolen](https://neoru-droid.com/en/games/probably-stolen/)** · [GitHub](https://github.com/neoru-droid/probably-stolen-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41291&p=474749#p474749) · Early access
+- **[Professor Layton and the New World of Steam](https://neoru-droid.com/en/games/professor-layton-new-world-of-steam/)** · [GitHub](https://github.com/neoru-droid/professor-layton-new-world-of-steam-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41807)
+- **[Quarantine Zone: The Last Check](https://neoru-droid.com/en/games/quarantine-zone-the-last-check/)** · [GitHub](https://github.com/neoru-droid/quarantine-zone-the-last-check-mod-ru) · Early access
+- **[R.E.P.O.](https://neoru-droid.com/en/games/repo/)** · [GitHub](https://github.com/neoru-droid/repo-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34163&p=474411#p474411)
+- **[ReStory: Chill Electronics Repairs](https://neoru-droid.com/en/games/restory/)** · [GitHub](https://github.com/neoru-droid/restory-mod-ru) · Early access
 
-Русификаторы, таблицы .CT, сохранения и фиксы под патчи Steam открыты сразу в каталоге, на Boosty, GitHub, PlayGround и FearLess CE. Новые мод-меню выходят на Boosty на 14 дней раньше (150 ₽/мес), флагманы - на 30 дней (290 ₽/мес), затем открываются всем.
+</details>
 
-**[Каталог с поиском (neoru-droid.com)](https://neoru-droid.com/)** · **[Гайды](https://neoru-droid.com/guides/)** · **[Безопасность и VT](https://neoru-droid.com/security/)** · **[Boosty](https://boosty.to/cd_tixo)** · **[Telegram-канал](https://t.me/neoru_droid)** · **[Руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)**
+<details>
+<summary><strong>S ... Z</strong> · 12</summary>
 
-## Сейчас в раннем доступе и флагманы
+- **[Schedule I](https://neoru-droid.com/en/games/schedule-i/)** · [GitHub](https://github.com/neoru-droid/schedule-i-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34386&p=474344#p474344) · Early access
+- **[Slotbound](https://neoru-droid.com/en/games/slotbound/)** · [GitHub](https://github.com/neoru-droid/slotbound-mod-ru)
+- **[SULFUR](https://neoru-droid.com/en/games/sulfur/)** · [GitHub](https://github.com/neoru-droid/sulfur-mod-ru)
+- **[Tainted Grail: The Fall of Avalon](https://neoru-droid.com/en/games/tainted-grail-foa/)** · [GitHub](https://github.com/neoru-droid/tainted-grail-foa-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=39344&p=475328#p475328) · Early access
+- **[The Elder Scrolls V: Skyrim Special Edition](https://neoru-droid.com/en/games/skyrim-se/)** · [GitHub](https://github.com/neoru-droid/skyrim-se-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=29028&p=474593#p474593) · Early access
+- **[The Witcher 3: Wild Hunt - Remastered](https://neoru-droid.com/en/games/witcher-3-remastered/)** · [GitHub](https://github.com/neoru-droid/witcher-3-remastered-mod-ru) · Early access
+- **[Thief: The Dark Project Remastered](https://neoru-droid.com/en/games/thief-remastered/)** · [GitHub](https://github.com/neoru-droid/thief-remastered-mod) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41749&p=475314#p475314)
+- **[Transport Fever 3](https://neoru-droid.com/en/games/transport-fever-3/)** · [GitHub](https://github.com/neoru-droid/transport-fever-3-mod-ru)
+- **[Valheim](https://neoru-droid.com/en/games/valheim/)** · [GitHub](https://github.com/neoru-droid/valheim-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=22128&p=474314#p474314) · Early access
+- **[Warhammer 40,000: Dawn of War IV](https://neoru-droid.com/en/games/dawn-of-war-4/)** · [GitHub](https://github.com/neoru-droid/dawn-of-war-4-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41629&p=474835#p474835) · Early access
+- **[Warhammer Survivors](https://neoru-droid.com/en/games/warhammer-survivors/)** · [GitHub](https://github.com/neoru-droid/warhammer-survivors-mod-ru)
+- **[Zombies Aren&#x27;t Real](https://neoru-droid.com/en/games/zombies-arent-real/)** · [GitHub](https://github.com/neoru-droid/zombies-arent-real-trainer-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41817) · Early access
 
-| Игра (демо и файлы) | Что внутри | Ссылки |
-| --- | --- | --- |
-| **[The Witcher 3: Wild Hunt - Remastered](https://neoru-droid.com/games/witcher-3-remastered/)** | «Кодекс Волка» (RU/EN) под The Witcher 3 Remastered v5.02 DX12 без Script Merger: спавнер на 4 095 предметов, телепорты, 10 погод, бэкап сейвов и .CT (+11). · мод-меню в РД до 14.01 | [Демо и файлы](https://neoru-droid.com/games/witcher-3-remastered/) · [GitHub](https://github.com/neoru-droid/witcher-3-remastered-mod-ru) |
-| **[The Elder Scrolls V: Skyrim Special Edition](https://neoru-droid.com/games/skyrim-se/)** | «Скрижаль Стены Слов» (RU/EN) под Skyrim SE 1.7.104 без SKSE: живой спавнер из памяти, 14 телепортов, погода, 18 навыков, Save Vault и .CT (+15). · мод-меню в РД до 14.01 | [Демо и файлы](https://neoru-droid.com/games/skyrim-se/) · [GitHub](https://github.com/neoru-droid/skyrim-se-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=29028&p=474593#p474593) |
-| **[Gothic 1 Remake](https://neoru-droid.com/games/gothic-1-remake/)** | Панель «Скрижаль» (RU/EN): живые шкалы HP/MP, 47 предметов с поиском, 24-часовой циферблат Миненталя, точка возврата, бэкап сейвов и таблица .CT (+11). · мод-меню в РД до 14.01 | [Демо и файлы](https://neoru-droid.com/games/gothic-1-remake/) · [GitHub](https://github.com/neoru-droid/gothic-1-remake-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=39648&p=474609#p474609) |
-| **[Heroes of Might and Magic: Olden Era](https://neoru-droid.com/games/homm-olden-era/)** | Кодекс Полководца (RU/EN): 8 ресурсов, конструктор 7 слотов армии (155 юнитов), 320 артефактов, 24 сета, магия, законы, таблица .CT (+18) и сейв Храма. · мод-меню в РД до 13.01 | [Демо и файлы](https://neoru-droid.com/games/homm-olden-era/) · [GitHub](https://github.com/neoru-droid/homm-olden-era-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41700&p=474583#p474583) |
-| **[Hades II](https://neoru-droid.com/games/hades-2/)** | «Гримуар Гекаты» для Hades II 1.0: призыв даров 12 богов, выбор награды следующей двери, Арканы, Аспекты, бэкап сейва и таблица .CT (+15). · мод-меню в РД до 12.01 | [Демо и файлы](https://neoru-droid.com/games/hades-2/) · [GitHub](https://github.com/neoru-droid/hades-2-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=29092&p=474417#p474417) |
-| **[Attack on Titan 3 / A.O.T. 3](https://neoru-droid.com/games/attack-on-titan-3/)** | Полный русификатор текста v1.0, «Полевой планшет Разведкорпуса» v1.3.1 и обратимая таблица .CT (+38) v1.7 для Attack on Titan 3. · мод-меню в РД до 12.01 | [Демо и файлы](https://neoru-droid.com/games/attack-on-titan-3/) · [GitHub](https://github.com/neoru-droid/attack-on-titan-3-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41764&p=474129#p474129) |
-| **[Valheim](https://neoru-droid.com/games/valheim/)** | Рунный Щит Вальгаллы и обратимая таблица .CT (+20) под 1.0.32 (Deep North): компас Вегвизир, русский спавнер 909 предметов и все 7 сил боссов. · мод-меню в РД до 11.01 | [Демо и файлы](https://neoru-droid.com/games/valheim/) · [GitHub](https://github.com/neoru-droid/valheim-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=22128&p=474314#p474314) |
-| **[Tainted Grail: The Fall of Avalon](https://neoru-droid.com/games/tainted-grail-foa/)** | Походный фолиант «Хроника Авалона» и таблица .CT (+46) под билд 26288436: Диск Вирднесса, спавнер 3 000+ предметов и DLC Саррас. · мод-меню в РД до 10.01 | [Демо и файлы](https://neoru-droid.com/games/tainted-grail-foa/) · [GitHub](https://github.com/neoru-droid/tainted-grail-foa-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=39344&p=474294#p474294) |
-| **[Schedule I](https://neoru-droid.com/games/schedule-i/)** | «Кейс Хайленд-Лаб» и обратимая таблица .CT (+16) под v0.4.7f12: покупки $0, стелс, рост x60 и лаба. · мод-меню в РД до 10.01 | [Демо и файлы](https://neoru-droid.com/games/schedule-i/) · [GitHub](https://github.com/neoru-droid/schedule-i-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34386&p=474344#p474344) |
-| **[Hollow Knight: Silksong](https://neoru-droid.com/games/hollow-knight-silksong/)** | «Скрижаль Ткача» под Sea of Sorrow: Шёлковый якорь, мини-HUD, 11 Знаков и 70 инструментов без скамейки, Атлас, .CT (+18, v1.1) и сейв Акта 1. · мод-меню в РД до 15.01 | [Демо и файлы](https://neoru-droid.com/games/hollow-knight-silksong/) · [GitHub](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=36400&p=474231#p474231) |
-| **[Probably Stolen](https://neoru-droid.com/games/probably-stolen/)** | «Реестр Скупщика» v2.0: кожаная книга с X-Ray визором, станки 1.0.1.5, Реактор 36/36, Оружейка, Биржа, лотерея 6/6, каталог 611 вещей и .CT (+20). · мод-меню в РД до 16.01 | [Демо и файлы](https://neoru-droid.com/games/probably-stolen/) · [GitHub](https://github.com/neoru-droid/probably-stolen-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41291&p=474749#p474749) |
-| **[Warhammer 40,000: Dawn of War IV](https://neoru-droid.com/games/dawn-of-war-4/)** | «Когитатор» v3.0: 4 авто-темы фракций, Кодекс с 74 портретами, Кузница отряда, Арсенал стратагем, герои x99, глушение врагов и бесплатная .CT v3.0. · мод-меню в РД до 17.01 | [Демо и файлы](https://neoru-droid.com/games/dawn-of-war-4/) · [GitHub](https://github.com/neoru-droid/dawn-of-war-4-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41629&p=474835#p474835) |
-| **[Drink the Ocean](https://neoru-droid.com/games/drink-the-ocean/)** | Встроенное мод-меню «Пульт океана» (RU / EN) для Drink the Ocean v0.5.6: океан, кошелёк, слитки, флот, 5 бустов, телепорты к артефактам и .CT. · мод-меню в РД до 02.01 | [Демо и файлы](https://neoru-droid.com/games/drink-the-ocean/) · [GitHub](https://github.com/neoru-droid/drink-the-ocean-mod-ru) |
-| **[Defilade](https://neoru-droid.com/games/defilade/)** | Полный русификатор Defilade с выбором языка в настройках, отдельное мод-меню «Пульт штаба» (RU / EN) со спавнером 36 юнитов и бесплатные .CT. · мод-меню в РД до 30.12 | [Демо и файлы](https://neoru-droid.com/games/defilade/) · [GitHub](https://github.com/neoru-droid/defilade-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41753&p=474677#p474677) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3856988157) |
-| **[Drunken Goddess Reflux](https://neoru-droid.com/games/drunken-goddess-reflux/)** | Поднос богини и бесплатная таблица .CT (+11): рентген 3 рюмок под столом, подмена напитков, градус и ключи. · мод-меню в РД до 20.12 | [Демо и файлы](https://neoru-droid.com/games/drunken-goddess-reflux/) · [GitHub](https://github.com/neoru-droid/drunken-goddess-reflux-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41785) |
-| **[10 Million Pixels](https://neoru-droid.com/games/10-million-pixels/)** | Перевёл игру на русский и собрал отдельное мод-меню «Оптиметр 10MP» (RU / EN): сонар, защита Золотого пикселя, лаборатория шаров, .CT и сейвы. · мод-меню в РД до 20.12 | [Демо и файлы](https://neoru-droid.com/games/10-million-pixels/) · [GitHub](https://github.com/neoru-droid/10-million-pixels-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41806) |
-| **[Professor Layton and the New World of Steam](https://neoru-droid.com/games/professor-layton-new-world-of-steam/)** | Перевёл игру на русский и собрал мод-меню «Полевой саквояж Профессора» (RU / EN): загадки по F6, подсказки за 0 монет, хронометр, .CT и сейв. · мод-меню в РД до 21.12 | [Демо и файлы](https://neoru-droid.com/games/professor-layton-new-world-of-steam/) · [GitHub](https://github.com/neoru-droid/professor-layton-new-world-of-steam-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41807) |
-| **[Zombies Aren't Real](https://neoru-droid.com/games/zombies-arent-real/)** | Перевод кампании и кооператива под 0.46.6. Мод-меню v3.0 «Бортовой планшет AC-130» [EN/RU] (13 городов, пожары, осада, 5 пресетов) и .CT v3.0. · мод-меню в РД до 30.12 | [Демо и файлы](https://neoru-droid.com/games/zombies-arent-real/) · [GitHub](https://github.com/neoru-droid/zombies-arent-real-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41817) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840725363) |
-| **[Path of Exile 2](https://neoru-droid.com/poe2/)** | «Гримуар Изгнанника» (RU / EN): Read-Only оверлей и веб-планировщик билдов с деревом на 4 916 узлов, трекером Актов 1-6, оценкой Ctrl+C и экспортом .build. | [Демо и файлы](https://neoru-droid.com/poe2/) · [GitHub](https://github.com/neoru-droid/poe2-copilot) |
-| **[FINAL FANTASY RESONANCE](https://neoru-droid.com/games/final-fantasy-resonance/)** | Полный русификатор (текст, шрифты и 13 текстур обучения), мод-меню «Кристальная Скрижаль Резонанса» (+22), .CT (+14) и 2 стартовых сейва. | [Демо и файлы](https://neoru-droid.com/games/final-fantasy-resonance/) · [GitHub](https://github.com/neoru-droid/final-fantasy-resonance-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41226&p=474335#p474335) |
-| **[Cult of the Lamb](https://neoru-droid.com/games/cult-of-the-lamb/)** | «Книга Культа»: расклад Таро с Колесом Ритуалов, обе ветки Доктрин, призыв Епископов, чертежи, заморозка дня, арсенал с иконками, .CT и сейв. | [Демо и файлы](https://neoru-droid.com/games/cult-of-the-lamb/) · [GitHub](https://github.com/neoru-droid/cult-of-the-lamb-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34583&p=474318#p474318) |
-| **[Thief: The Dark Project Remastered](https://neoru-droid.com/games/thief-remastered/)** | Перевод Thief Gold (DarkFate или neoru-droid), «Тусклого зеркала», «Хранилища» и The Black Parade v1.2.4, озвучка WebCool/Dark Fate, мод-меню и .CT. | [Демо и файлы](https://neoru-droid.com/games/thief-remastered/) · [GitHub](https://github.com/neoru-droid/thief-remastered-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41749&p=474329#p474329) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3850479662) |
-| **[Mewgenics](https://neoru-droid.com/games/mewgenics/)** | «Лаборатория доктора Бини» и таблица Cheat Engine: спавн секретных котов, бессмертие, ваншот, колбы расчёта инбридинга и Реаниматор. | [Демо и файлы](https://neoru-droid.com/games/mewgenics/) · [GitHub](https://github.com/neoru-droid/mewgenics-mod-ru) |
-| **[Graveyard Keeper 2](https://neoru-droid.com/games/graveyard-keeper-2/)** | «Фолиант Хранителя»: магнит лута и сфер, быстрый сон, Гримуар алхимии с фильтром рун, слоты бэкапа сейвов и режим песочницы. | [Демо и файлы](https://neoru-droid.com/games/graveyard-keeper-2/) · [GitHub](https://github.com/neoru-droid/graveyard-keeper-2-mod-ru) |
-| **[Transport Fever 3](https://neoru-droid.com/games/transport-fever-3/)** | Lua-моды «Пульт диспетчера», «Конструктор карты» и «Все эпохи (1850-2050)» для Windows, Steam Deck и macOS, плюс таблица .CT. | [Демо и файлы](https://neoru-droid.com/games/transport-fever-3/) · [GitHub](https://github.com/neoru-droid/transport-fever-3-mod-ru) |
-| **[Grand Theft Auto VI](https://neoru-droid.com/games/gta-6/)** | Набор для 50+ форков GTA VI: Мод-меню v3.3 (NoClip в интерьерах, Kelvaroq, ADS 1P/3P, банк Vodka), Chaos Mod v3.0, лаунчер и .CT (+22). | [Демо и файлы](https://neoru-droid.com/games/gta-6/) |
+</details>
 
-## Русификаторы
+**Navigator**
 
-| Игра (демо и файлы) | Что внутри | Ссылки |
-| --- | --- | --- |
-| **[Melvor Idle 2: A RuneScape Adventure](https://neoru-droid.com/games/melvor-idle-2/)** | Полный русский перевод игры, внутриигровое мод-меню «Рунная Шкатулка Мастера» (+22), таблица .CT (+16) и 2 сохранения под 0.11.7-alpha. | [Демо и файлы](https://neoru-droid.com/games/melvor-idle-2/) · [GitHub](https://github.com/neoru-droid/melvor-idle-2-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?p=474332#p474332) |
-| **[Rage in Peace](https://neoru-droid.com/games/rage-in-peace/)** | Сюжет, досье Тимми, карта глав, субтитры и меню на русском, плюс перерисованные логотип Т.Р.А.Г.И.К. и штамп ПОГИБ. | [Демо и файлы](https://neoru-droid.com/games/rage-in-peace/) · [GitHub](https://github.com/neoru-droid/rage-in-peace-ru) |
-| **[Am I Nima](https://neoru-droid.com/games/am-i-nima/)** | Полный русский перевод текста, дневника, вывесок и кодового замка. Отдельно доступны мод-меню «Тетрадь Нимы», таблица .CT и сохранение. | [Демо и файлы](https://neoru-droid.com/games/am-i-nima/) · [GitHub](https://github.com/neoru-droid/am-i-nima-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3847378430) |
-| **[Rekindled: Cozy Tavern Life](https://neoru-droid.com/games/rekindled/)** | Интерфейс, книга таверны и диалоги на русском с кириллическими шрифтами. Отдельно доступны «Книга трактирщика», .CT и сохранение. | [Демо и файлы](https://neoru-droid.com/games/rekindled/) · [GitHub](https://github.com/neoru-droid/rekindled-ru) |
-| **[The Magus Circle](https://neoru-droid.com/games/the-magus-circle/)** | Диалоги, заклинания, реликвии и достижения на русском с пиксельными шрифтами. Отдельно доступны гримуар мод-меню и таблица .CT. | [Демо и файлы](https://neoru-droid.com/games/the-magus-circle/) · [GitHub](https://github.com/neoru-droid/the-magus-circle-ru) |
-| **[Playrooms](https://neoru-droid.com/games/playrooms/)** | Интерфейс Playrooms95, реплики скрепки Балли, письма и телетекст на русском. Отдельно доступны мод-меню и таблица .CT. | [Демо и файлы](https://neoru-droid.com/games/playrooms/) · [GitHub](https://github.com/neoru-droid/playrooms-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3844623165) |
-| **[Deleted Wiki: Clean Up the Lost Files](https://neoru-droid.com/games/deleted-wiki/)** | Каталог, форум, скрипты, реплики вИИрона и умный поиск е/ё на русском. Отдельно доступны мод-меню и таблица .CT. | [Демо и файлы](https://neoru-droid.com/games/deleted-wiki/) · [GitHub](https://github.com/neoru-droid/deleted-wiki-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3842897222) |
-| **[Frontier Tale](https://neoru-droid.com/games/frontier-tale/)** | Сюжетные диалоги, предметы, рецепты, задания, мини-карта и редактор карт на русском под патч 2.2.1. | [Демо и файлы](https://neoru-droid.com/games/frontier-tale/) · [GitHub](https://github.com/neoru-droid/frontier-tale-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840837132) |
-| **[We March as One](https://neoru-droid.com/games/we-march-as-one/)** | Кампания, древо навыков и достижения на русском с кириллическими шрифтами. Отдельно доступны мод-меню на золото и славу и таблица .CT. | [Демо и файлы](https://neoru-droid.com/games/we-march-as-one/) · [GitHub](https://github.com/neoru-droid/we-march-as-one-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840161059) |
-| **[Grim Trials](https://neoru-droid.com/games/grim-trials/)** | Сюжет Академии, навыки, благословения, снаряжение, гримуар, кат-сцены и достижения на русском с родными кириллическими шрифтами. | [Демо и файлы](https://neoru-droid.com/games/grim-trials/) · [GitHub](https://github.com/neoru-droid/grim-trials-ru) |
-| **[Broken Reality](https://neoru-droid.com/games/broken-reality/)** | Диалоги всех локаций, задания журнала, 3D-реплики, браузер, терминалы и имена персонажей на русском без правки файлов игры. | [Демо и файлы](https://neoru-droid.com/games/broken-reality/) · [GitHub](https://github.com/neoru-droid/broken-reality-ru) |
+- **[Path of Exile 2](https://neoru-droid.com/en/poe2/)** · [GitHub](https://github.com/neoru-droid/poe2-copilot)
 
-## Мод-меню и таблицы Cheat Engine
+</details>
 
-| Игра (демо и файлы) | Что внутри | Ссылки |
-| --- | --- | --- |
-| **[R.E.P.O.](https://neoru-droid.com/games/repo/)** | Терминал Налоговика и таблица .CT (+17) под v0.5.4: живой радар Т.Л.Ж.К., 3D-сканер, спавнер с 3D-иконками, магнит ценностей и 13 апгрейдов. | [Демо и файлы](https://neoru-droid.com/games/repo/) · [GitHub](https://github.com/neoru-droid/repo-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34163&p=474411#p474411) |
-| **[Moon Sweepers](https://neoru-droid.com/games/moon-sweepers/)** | Полевой журнал LSD для лунных смен: орбитальная зачистка, казна, щётка, роверы, рой роботов, таблица .CT и сейв на $500 000. | [Демо и файлы](https://neoru-droid.com/games/moon-sweepers/) · [GitHub](https://github.com/neoru-droid/moon-sweepers-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41774) |
-| **[Abyssal Lapidary](https://neoru-droid.com/games/abyssal-lapidary/)** | «Саквояж огранщика», обратимая таблица .CT и сейв «Богатый старт» (250 000 монет) под v1.0.4. | [Демо и файлы](https://neoru-droid.com/games/abyssal-lapidary/) · [GitHub](https://github.com/neoru-droid/abyssal-lapidary-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41777) |
-| **[Lost Bitcoin](https://neoru-droid.com/games/lost-bitcoin/)** | ЭЛТ-прибор «Крипто-сканер»: живой радар Биткоин-флешки и сейфов, телепорт, печь x10, 134 улучшения, фабрика x8, таблица .CT (+14) и сейв. | [Демо и файлы](https://neoru-droid.com/games/lost-bitcoin/) · [GitHub](https://github.com/neoru-droid/lost-bitcoin-mod-ru) |
-| **[Dirt Town](https://neoru-droid.com/games/dirt-town/)** | Планшет «Пульт прораба»: карта маяков Долины, спавнер 23 машин с фото, манометр тяги в кН, погода, касса, .CT и стартовый сейв. | [Демо и файлы](https://neoru-droid.com/games/dirt-town/) · [GitHub](https://github.com/neoru-droid/dirt-town-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?p=474151#p474151) |
-| **[Dumpster Gang](https://neoru-droid.com/games/dumpster-gang/)** | Планшет-досье Поли: шкала тревоги Ловца, невидимка, соло-сила переноски, гардероб шляп, таблица .CT (+10) и сейв «Свободный старт». | [Демо и файлы](https://neoru-droid.com/games/dumpster-gang/) · [GitHub](https://github.com/neoru-droid/dumpster-gang-mod-ru) |
-| **[Orion Blue](https://neoru-droid.com/games/orion-blue/)** | «Бортовой журнал Ориона»: рыбалка без обрыва, каталог предметов и рыб, шпаргалка подарков для жителей и открытие флота. Плюс .CT и сейв. | [Демо и файлы](https://neoru-droid.com/games/orion-blue/) · [GitHub](https://github.com/neoru-droid/orion-blue-mod-ru) |
-| **[GrimKeep](https://neoru-droid.com/games/grimkeep/)** | «Чаша Костей»: редактор граней кубиков, расчёт комбо атаки и защиты, пресеты чаши и справочник предметов. Плюс таблица .CT и сохранение. | [Демо и файлы](https://neoru-droid.com/games/grimkeep/) · [GitHub](https://github.com/neoru-droid/grimkeep-mod-ru) |
-| **[SULFUR](https://neoru-droid.com/games/sulfur/)** | «Книга Прихода» для SULFUR 1.0: страховка лута при смерти, книга рецептов Кулинарии, Мастерская масел, каталог предметов, биомы, .CT и сейв. | [Демо и файлы](https://neoru-droid.com/games/sulfur/) · [GitHub](https://github.com/neoru-droid/sulfur-mod-ru) |
-| **[Warhammer Survivors](https://neoru-droid.com/games/warhammer-survivors/)** | Когитатор Оружейной для 40K и AoS: граф эволюций, ДПС-метр, выдача пушек и карт Таро, боевые режимы и краски. Плюс таблица .CT и сейв. | [Демо и файлы](https://neoru-droid.com/games/warhammer-survivors/) · [GitHub](https://github.com/neoru-droid/warhammer-survivors-mod-ru) |
-| **[9 Kings](https://neoru-droid.com/games/9-kings/)** | «Стол Короля»: Архитектор поля 5x5, Конструктор руки, бесплатные рероллы, множители армии и указы. Плюс таблица .CT и стартовый сейв. | [Демо и файлы](https://neoru-droid.com/games/9-kings/) · [GitHub](https://github.com/neoru-droid/9-kings-mod-ru) |
-| **[Dungeonbound](https://neoru-droid.com/games/dungeonbound/)** | «Гримуар Подземелий» для соло-режима: бессмертие, враги с 1 ОЗ, золото, легендарный комплект и открытие героев. Плюс таблица .CT и сохранение. | [Демо и файлы](https://neoru-droid.com/games/dungeonbound/) · [GitHub](https://github.com/neoru-droid/dungeonbound-mod-ru) |
-| **[Never Sort By Color](https://neoru-droid.com/games/never-sort-by-color/)** | «Органайзер ящиков»: автосортировка деталей, навыки без отката, сборка MOC и укладка ящиков. Плюс таблица .CT и стартовое сохранение. | [Демо и файлы](https://neoru-droid.com/games/never-sort-by-color/) · [GitHub](https://github.com/neoru-droid/never-sort-by-color-mod-ru) |
-| **[Can 'Em All](https://neoru-droid.com/games/can-em-all/)** | «Пульт цеха»: автосбор в фарш-машины, джекпот слота, сияющие банки, пауза смены и всё оружие. Плюс таблица .CT и стартовое сохранение. | [Демо и файлы](https://neoru-droid.com/games/can-em-all/) · [GitHub](https://github.com/neoru-droid/can-em-all-mod-ru) |
-| **[Find The Needle](https://neoru-droid.com/games/find-the-needle/)** | «Пульт ангара»: 3D-сканер игл сквозь стог, телепорт, раскопка воронки, все технологии и полёт. Плюс таблица .CT и стартовое сохранение. | [Демо и файлы](https://neoru-droid.com/games/find-the-needle/) · [GitHub](https://github.com/neoru-droid/find-the-needle-mod-ru) |
-| **[Sandustry](https://neoru-droid.com/games/sandustry/)** | «Пульт фабрики»: ресурсы, энергия сети, бесплатные технологии, все постройки и снаряжение. Плюс таблица .CT и стартовое сохранение. | [Демо и файлы](https://neoru-droid.com/games/sandustry/) · [GitHub](https://github.com/neoru-droid/sandustry-mod-ru) |
-| **[Reshine](https://neoru-droid.com/games/reshine/)** | «Картотека реставратора»: разборка, очистка и электролиз в 1 клик, подсветка грязи и открытие каталога. Плюс таблица .CT и сохранение. | [Демо и файлы](https://neoru-droid.com/games/reshine/) · [GitHub](https://github.com/neoru-droid/reshine-mod-ru) |
-| **[Slotbound](https://neoru-droid.com/games/slotbound/)** | Панель «Механизм слота»: бесплатные спины, бессмертная база, редкость юнитов и улучшения кузни. Плюс таблица .CT и стартовое сохранение. | [Демо и файлы](https://neoru-droid.com/games/slotbound/) · [GitHub](https://github.com/neoru-droid/slotbound-mod-ru) |
-| **[No Asteroids](https://neoru-droid.com/games/no-asteroids/)** | Бортовой терминал SX-19: кислород, джетпак, безлимитный трюм, батарея орудий корабля, дроны и апгрейды. Плюс таблица .CT и сохранение. | [Демо и файлы](https://neoru-droid.com/games/no-asteroids/) · [GitHub](https://github.com/neoru-droid/no-asteroids-mod-ru) |
-| **[PC Store Together](https://neoru-droid.com/games/pc-store-together/)** | Панель StoreOS: деньги и репутация, все навыки ремонта, мгновенная чистка ПК от пыли и вирусов, охлаждение. Плюс .CT и сохранение. | [Демо и файлы](https://neoru-droid.com/games/pc-store-together/) · [GitHub](https://github.com/neoru-droid/pc-store-together-mod-ru) |
-| **[Ski-E-O! Ski Resort Tycoon](https://neoru-droid.com/games/ski-e-o/)** | Стартовый бюджет, заморозка счёта, репутация курорта, бесплатные снегопушки, быстрая камера и ускорение симуляции. Плюс .CT и сейв. | [Демо и файлы](https://neoru-droid.com/games/ski-e-o/) · [GitHub](https://github.com/neoru-droid/ski-e-o-mod-ru) |
-| **[Dice Hoarder](https://neoru-droid.com/games/dice-hoarder/)** | Прокачка всех навыков, бесконечная выносливость, дальний захват, автокрафт и автосортировка. Плюс таблица .CT и сохранение. | [Демо и файлы](https://neoru-droid.com/games/dice-hoarder/) · [GitHub](https://github.com/neoru-droid/dice-hoarder-mod-ru) |
-| **[SHRED A BILLION](https://neoru-droid.com/games/shred-a-billion/)** | Деньги и слитки, очки навыков, все инструменты со старта, магнит купюр, полёт и ускорение игры. Плюс таблица .CT и сохранение. | [Демо и файлы](https://neoru-droid.com/games/shred-a-billion/) · [GitHub](https://github.com/neoru-droid/shred-a-billion-mod-ru) |
-| **[One More Lawn](https://neoru-droid.com/games/one-more-lawn/)** | Ускоренная косилка, широкая дека, бесконечное топливо, мгновенный покос участка, деньги и смена погоды. Плюс таблица .CT. | [Демо и файлы](https://neoru-droid.com/games/one-more-lawn/) · [GitHub](https://github.com/neoru-droid/one-more-lawn-mod-ru) |
-| **[How They Built the Pyramids](https://neoru-droid.com/games/how-they-built-the-pyramids/)** | «Скрижаль Зодчего»: достройка ярусов, Золотой кирпич, казна, ушабти, быстрая сушка и конвейеры, телепорты, таблица .CT и сохранение. | [Демо и файлы](https://neoru-droid.com/games/how-they-built-the-pyramids/) · [GitHub](https://github.com/neoru-droid/how-they-built-the-pyramids-mod-ru) |
-| **[Booster Pack Heroes](https://neoru-droid.com/games/booster-pack-heroes/)** | Запас всех валют, неуязвимая башня, урон курсора, гарантированные фольгированные и гигантские карты в бустерах. Плюс .CT и сейв. | [Демо и файлы](https://neoru-droid.com/games/booster-pack-heroes/) · [GitHub](https://github.com/neoru-droid/booster-pack-heroes-mod-ru) |
-| **[Here Comes the Horde](https://neoru-droid.com/games/here-comes-the-horde/)** | Неуязвимая стена, быстрый призыв отрядов, бесплатная стройка, множители золота и душ и таланты за 1 душу. Плюс таблица .CT. | [Демо и файлы](https://neoru-droid.com/games/here-comes-the-horde/) · [GitHub](https://github.com/neoru-droid/here-comes-the-horde-mod-ru) |
+<details>
+<summary><strong>Русификаторы</strong> · 18 игр</summary>
 
-## Обновления и ранний доступ
+[Как установить](https://neoru-droid.com/kak-ustanovit/) · [Руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)
 
-- **Бесплатно («Отслеживать» на Boosty и Telegram)** - русификаторы, таблицы .CT, сохранения и уведомления о фиксах под новые патчи Steam.
-- **150 ₽/мес** (дешевле разового поста за 250 ₽) - ранний доступ на 14 дней к новым мод-меню для инди и средних игр и крупным обновлениям.
-- **290 ₽/мес («Флагманы и всё сразу»)** - всё из 150 ₽ плюс ранний доступ на 30 дней к крупным AA/AAA-флагманам (дешевле поста за 350 ₽) и приоритетный разбор баг-репортов.
-- **590 ₽/мес («Максимальная поддержка и приоритет»)** - всё из 290 ₽ плюс приоритетный разбор твоих предложений по новым играм и мелким доработкам по каталогу в ЛС Boosty.
+- **[10 Million Pixels](https://neoru-droid.com/games/10-million-pixels/)** · [GitHub](https://github.com/neoru-droid/10-million-pixels-ru)
+- **[Am I Nima](https://neoru-droid.com/games/am-i-nima/)** · [GitHub](https://github.com/neoru-droid/am-i-nima-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3847378430)
+- **[Attack on Titan 3 / A.O.T. 3](https://neoru-droid.com/games/attack-on-titan-3/)** · [GitHub](https://github.com/neoru-droid/attack-on-titan-3-ru)
+- **[Broken Reality](https://neoru-droid.com/games/broken-reality/)** · [GitHub](https://github.com/neoru-droid/broken-reality-ru)
+- **[Defilade](https://neoru-droid.com/games/defilade/)** · [GitHub](https://github.com/neoru-droid/defilade-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3856988157)
+- **[Deleted Wiki: Clean Up the Lost Files](https://neoru-droid.com/games/deleted-wiki/)** · [GitHub](https://github.com/neoru-droid/deleted-wiki-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3842897222)
+- **[FINAL FANTASY RESONANCE](https://neoru-droid.com/games/final-fantasy-resonance/)** · [GitHub](https://github.com/neoru-droid/final-fantasy-resonance-ru)
+- **[Frontier Tale](https://neoru-droid.com/games/frontier-tale/)** · [GitHub](https://github.com/neoru-droid/frontier-tale-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840837132)
 
-**[Поддержать разработку и ранний доступ на Boosty](https://boosty.to/cd_tixo)**
+- **[Grim Trials](https://neoru-droid.com/games/grim-trials/)** · [GitHub](https://github.com/neoru-droid/grim-trials-ru)
+- **[Melvor Idle 2: A RuneScape Adventure](https://neoru-droid.com/games/melvor-idle-2/)** · [GitHub](https://github.com/neoru-droid/melvor-idle-2-ru)
+
+- **[Playrooms](https://neoru-droid.com/games/playrooms/)** · [GitHub](https://github.com/neoru-droid/playrooms-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3844623165)
+- **[Professor Layton and the New World of Steam](https://neoru-droid.com/games/professor-layton-new-world-of-steam/)** · [GitHub](https://github.com/neoru-droid/professor-layton-new-world-of-steam-ru)
+- **[Rage in Peace](https://neoru-droid.com/games/rage-in-peace/)** · [GitHub](https://github.com/neoru-droid/rage-in-peace-ru)
+- **[Rekindled: Cozy Tavern Life](https://neoru-droid.com/games/rekindled/)** · [GitHub](https://github.com/neoru-droid/rekindled-ru)
+
+- **[The Magus Circle](https://neoru-droid.com/games/the-magus-circle/)** · [GitHub](https://github.com/neoru-droid/the-magus-circle-ru)
+- **[Thief: The Dark Project Remastered](https://neoru-droid.com/games/thief-remastered/)** · [GitHub](https://github.com/neoru-droid/thief-remastered-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3850479662)
+- **[We March as One](https://neoru-droid.com/games/we-march-as-one/)** · [GitHub](https://github.com/neoru-droid/we-march-as-one-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840161059)
+- **[Zombies Aren&#x27;t Real](https://neoru-droid.com/games/zombies-arent-real/)** · [GitHub](https://github.com/neoru-droid/zombies-arent-real-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840725363)
+
+</details>
+
+<details>
+<summary><strong>Мод-меню и .CT</strong> · 63 игры</summary>
+
+<details>
+<summary><strong>0 ... F</strong> · 19</summary>
+
+- **[10 Million Pixels](https://neoru-droid.com/games/10-million-pixels/)** · [GitHub](https://github.com/neoru-droid/10-million-pixels-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41806)
+- **[9 Kings](https://neoru-droid.com/games/9-kings/)** · [GitHub](https://github.com/neoru-droid/9-kings-mod-ru)
+- **[Abyssal Lapidary](https://neoru-droid.com/games/abyssal-lapidary/)** · [GitHub](https://github.com/neoru-droid/abyssal-lapidary-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41777)
+- **[Am I Nima](https://neoru-droid.com/games/am-i-nima/)** · [GitHub](https://github.com/neoru-droid/am-i-nima-mod-ru)
+- **[Attack on Titan 3 / A.O.T. 3](https://neoru-droid.com/games/attack-on-titan-3/)** · [GitHub](https://github.com/neoru-droid/attack-on-titan-3-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41764&p=474129#p474129) · Ранний доступ к моду
+- **[Booster Pack Heroes](https://neoru-droid.com/games/booster-pack-heroes/)** · [GitHub](https://github.com/neoru-droid/booster-pack-heroes-mod-ru)
+- **[Cairn](https://neoru-droid.com/games/cairn/)** · [GitHub](https://github.com/neoru-droid/cairn-mod-ru) · Ранний доступ к моду
+- **[Can &#x27;Em All](https://neoru-droid.com/games/can-em-all/)** · [GitHub](https://github.com/neoru-droid/can-em-all-mod-ru)
+- **[Cult of the Lamb](https://neoru-droid.com/games/cult-of-the-lamb/)** · [GitHub](https://github.com/neoru-droid/cult-of-the-lamb-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34583&p=474318#p474318)
+- **[Defilade](https://neoru-droid.com/games/defilade/)** · [GitHub](https://github.com/neoru-droid/defilade-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41753&p=474677#p474677) · Ранний доступ к моду
+- **[Deleted Wiki: Clean Up the Lost Files](https://neoru-droid.com/games/deleted-wiki/)** · [GitHub](https://github.com/neoru-droid/deleted-wiki-trainer-ru)
+- **[Dice Hoarder](https://neoru-droid.com/games/dice-hoarder/)** · [GitHub](https://github.com/neoru-droid/dice-hoarder-mod-ru)
+- **[Dirt Town](https://neoru-droid.com/games/dirt-town/)** · [GitHub](https://github.com/neoru-droid/dirt-town-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?p=474151#p474151)
+- **[Drink the Ocean](https://neoru-droid.com/games/drink-the-ocean/)** · [GitHub](https://github.com/neoru-droid/drink-the-ocean-mod-ru) · Ранний доступ к моду
+- **[Drunken Goddess Reflux](https://neoru-droid.com/games/drunken-goddess-reflux/)** · [GitHub](https://github.com/neoru-droid/drunken-goddess-reflux-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41785)
+- **[Dumpster Gang](https://neoru-droid.com/games/dumpster-gang/)** · [GitHub](https://github.com/neoru-droid/dumpster-gang-mod-ru)
+- **[Dungeonbound](https://neoru-droid.com/games/dungeonbound/)** · [GitHub](https://github.com/neoru-droid/dungeonbound-mod-ru)
+- **[FINAL FANTASY RESONANCE](https://neoru-droid.com/games/final-fantasy-resonance/)** · [GitHub](https://github.com/neoru-droid/final-fantasy-resonance-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41226&p=474335#p474335)
+- **[Find The Needle](https://neoru-droid.com/games/find-the-needle/)** · [GitHub](https://github.com/neoru-droid/find-the-needle-mod-ru)
+
+</details>
+
+<details>
+<summary><strong>G ... M</strong> · 14</summary>
+
+- **[Gothic 1 Remake](https://neoru-droid.com/games/gothic-1-remake/)** · [GitHub](https://github.com/neoru-droid/gothic-1-remake-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=39648&p=474609#p474609) · Ранний доступ к моду
+- **[Graveyard Keeper 2](https://neoru-droid.com/games/graveyard-keeper-2/)** · [GitHub](https://github.com/neoru-droid/graveyard-keeper-2-mod-ru)
+- **[GrimKeep](https://neoru-droid.com/games/grimkeep/)** · [GitHub](https://github.com/neoru-droid/grimkeep-mod-ru)
+- **[Hades II](https://neoru-droid.com/games/hades-2/)** · [GitHub](https://github.com/neoru-droid/hades-2-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=29092&p=474417#p474417) · Ранний доступ к моду
+- **[Here Comes the Horde](https://neoru-droid.com/games/here-comes-the-horde/)** · [GitHub](https://github.com/neoru-droid/here-comes-the-horde-mod-ru)
+- **[Heroes of Might and Magic: Olden Era](https://neoru-droid.com/games/homm-olden-era/)** · [GitHub](https://github.com/neoru-droid/homm-olden-era-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41700&p=474583#p474583) · Ранний доступ к моду
+- **[Hollow Knight: Silksong](https://neoru-droid.com/games/hollow-knight-silksong/)** · [GitHub](https://github.com/neoru-droid/hollow-knight-silksong-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=36400&p=474231#p474231) · Ранний доступ к моду
+- **[How They Built the Pyramids](https://neoru-droid.com/games/how-they-built-the-pyramids/)** · [GitHub](https://github.com/neoru-droid/how-they-built-the-pyramids-mod-ru)
+- **[Lost Bitcoin](https://neoru-droid.com/games/lost-bitcoin/)** · [GitHub](https://github.com/neoru-droid/lost-bitcoin-mod-ru)
+- **[Megabonk](https://neoru-droid.com/games/megabonk/)** · [GitHub](https://github.com/neoru-droid/megabonk-mod-ru) · Ранний доступ к моду
+- **[Melvor Idle 2: A RuneScape Adventure](https://neoru-droid.com/games/melvor-idle-2/)** · [GitHub](https://github.com/neoru-droid/melvor-idle-2-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?p=474332#p474332)
+- **[MENACE](https://neoru-droid.com/games/menace/)** · [GitHub](https://github.com/neoru-droid/menace-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=38170&p=475412#p475412) · Ранний доступ к моду
+- **[Mewgenics](https://neoru-droid.com/games/mewgenics/)** · [GitHub](https://github.com/neoru-droid/mewgenics-mod-ru)
+- **[Moon Sweepers](https://neoru-droid.com/games/moon-sweepers/)** · [GitHub](https://github.com/neoru-droid/moon-sweepers-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41774)
+
+</details>
+
+<details>
+<summary><strong>N ... R</strong> · 13</summary>
+
+- **[Never Sort By Color](https://neoru-droid.com/games/never-sort-by-color/)** · [GitHub](https://github.com/neoru-droid/never-sort-by-color-mod-ru)
+- **[No Asteroids](https://neoru-droid.com/games/no-asteroids/)** · [GitHub](https://github.com/neoru-droid/no-asteroids-mod-ru)
+- **[One More Lawn](https://neoru-droid.com/games/one-more-lawn/)** · [GitHub](https://github.com/neoru-droid/one-more-lawn-mod-ru)
+- **[Orion Blue](https://neoru-droid.com/games/orion-blue/)** · [GitHub](https://github.com/neoru-droid/orion-blue-mod-ru)
+- **[PC Store Together](https://neoru-droid.com/games/pc-store-together/)** · [GitHub](https://github.com/neoru-droid/pc-store-together-mod-ru)
+- **[Playrooms](https://neoru-droid.com/games/playrooms/)** · [GitHub](https://github.com/neoru-droid/playrooms-trainer-ru)
+- **[Probably Stolen](https://neoru-droid.com/games/probably-stolen/)** · [GitHub](https://github.com/neoru-droid/probably-stolen-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41291&p=474749#p474749) · Ранний доступ к моду
+- **[Professor Layton and the New World of Steam](https://neoru-droid.com/games/professor-layton-new-world-of-steam/)** · [GitHub](https://github.com/neoru-droid/professor-layton-new-world-of-steam-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41807)
+- **[Quarantine Zone: The Last Check](https://neoru-droid.com/games/quarantine-zone-the-last-check/)** · [GitHub](https://github.com/neoru-droid/quarantine-zone-the-last-check-mod-ru) · Ранний доступ к моду
+- **[R.E.P.O.](https://neoru-droid.com/games/repo/)** · [GitHub](https://github.com/neoru-droid/repo-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34163&p=474411#p474411)
+- **[Rekindled: Cozy Tavern Life](https://neoru-droid.com/games/rekindled/)** · [GitHub](https://github.com/neoru-droid/rekindled-mod-ru)
+- **[Reshine](https://neoru-droid.com/games/reshine/)** · [GitHub](https://github.com/neoru-droid/reshine-mod-ru)
+- **[ReStory: Chill Electronics Repairs](https://neoru-droid.com/games/restory/)** · [GitHub](https://github.com/neoru-droid/restory-mod-ru) · Ранний доступ к моду
+
+</details>
+
+<details>
+<summary><strong>S ... Z</strong> · 17</summary>
+
+- **[Sandustry](https://neoru-droid.com/games/sandustry/)** · [GitHub](https://github.com/neoru-droid/sandustry-mod-ru)
+- **[Schedule I](https://neoru-droid.com/games/schedule-i/)** · [GitHub](https://github.com/neoru-droid/schedule-i-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34386&p=474344#p474344) · Ранний доступ к моду
+- **[SHRED A BILLION](https://neoru-droid.com/games/shred-a-billion/)** · [GitHub](https://github.com/neoru-droid/shred-a-billion-mod-ru)
+- **[Ski-E-O! Ski Resort Tycoon](https://neoru-droid.com/games/ski-e-o/)** · [GitHub](https://github.com/neoru-droid/ski-e-o-mod-ru)
+- **[Slotbound](https://neoru-droid.com/games/slotbound/)** · [GitHub](https://github.com/neoru-droid/slotbound-mod-ru)
+- **[SULFUR](https://neoru-droid.com/games/sulfur/)** · [GitHub](https://github.com/neoru-droid/sulfur-mod-ru)
+- **[Tainted Grail: The Fall of Avalon](https://neoru-droid.com/games/tainted-grail-foa/)** · [GitHub](https://github.com/neoru-droid/tainted-grail-foa-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=39344&p=475328#p475328) · Ранний доступ к моду
+- **[The Elder Scrolls V: Skyrim Special Edition](https://neoru-droid.com/games/skyrim-se/)** · [GitHub](https://github.com/neoru-droid/skyrim-se-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=29028&p=474593#p474593) · Ранний доступ к моду
+- **[The Magus Circle](https://neoru-droid.com/games/the-magus-circle/)** · [GitHub](https://github.com/neoru-droid/the-magus-circle-mod-ru)
+- **[The Witcher 3: Wild Hunt - Remastered](https://neoru-droid.com/games/witcher-3-remastered/)** · [GitHub](https://github.com/neoru-droid/witcher-3-remastered-mod-ru) · Ранний доступ к моду
+- **[Thief: The Dark Project Remastered](https://neoru-droid.com/games/thief-remastered/)** · [GitHub](https://github.com/neoru-droid/thief-remastered-mod) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41749&p=475314#p475314)
+- **[Transport Fever 3](https://neoru-droid.com/games/transport-fever-3/)** · [GitHub](https://github.com/neoru-droid/transport-fever-3-mod-ru)
+- **[Valheim](https://neoru-droid.com/games/valheim/)** · [GitHub](https://github.com/neoru-droid/valheim-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=22128&p=474314#p474314) · Ранний доступ к моду
+- **[Warhammer 40,000: Dawn of War IV](https://neoru-droid.com/games/dawn-of-war-4/)** · [GitHub](https://github.com/neoru-droid/dawn-of-war-4-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41629&p=474835#p474835) · Ранний доступ к моду
+- **[Warhammer Survivors](https://neoru-droid.com/games/warhammer-survivors/)** · [GitHub](https://github.com/neoru-droid/warhammer-survivors-mod-ru)
+- **[We March as One](https://neoru-droid.com/games/we-march-as-one/)** · [GitHub](https://github.com/neoru-droid/we-march-as-one-trainer-ru)
+- **[Zombies Aren&#x27;t Real](https://neoru-droid.com/games/zombies-arent-real/)** · [GitHub](https://github.com/neoru-droid/zombies-arent-real-trainer-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41817) · Ранний доступ к моду
+
+</details>
+
+**Навигатор**
+
+- **[Path of Exile 2](https://neoru-droid.com/poe2/)** · [GitHub](https://github.com/neoru-droid/poe2-copilot)
+
+</details>
+
+<details>
+<summary><strong>Boosty</strong> · Сроки и подписки</summary>
+
+<p align="center"><a href="https://neoru-droid.com/#order-game"><img src="media/level-150.webp" width="32%" alt="Инди и средние игры"></a> <a href="https://neoru-droid.com/#order-game"><img src="media/level-290.webp" width="32%" alt="Все мод-меню"></a> <a href="https://neoru-droid.com/#order-game"><img src="media/level-590.webp" width="32%" alt="VIP · Прямая связь"></a></p>
+
+После раннего доступа мод-меню становятся бесплатными.
+
+- **150 ₽/мес · Инди и средние игры**. Доступ на 14 дней раньше.
+- **290 ₽/мес · ✦ Все мод-меню**. Включает первый уровень и флагманы за 30 дней до общего релиза.
+- **590 ₽/мес · VIP · Прямая связь**. Игры те же, что за 290 ₽. Личные сообщения и заявки на игры в приоритете.
+
+**[Подобрать подписку по игре](https://neoru-droid.com/#order-game)** · [Перейти на Boosty](https://boosty.to/cd_tixo)
+
+</details>
+
+[Установка](https://neoru-droid.com/kak-ustanovit/) · [VirusTotal](https://neoru-droid.com/security/) · [Telegram](https://t.me/neoru_droid)
