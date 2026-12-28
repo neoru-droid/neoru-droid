@@ -60,10 +60,11 @@
 </details>
 
 <details>
-<summary><strong>S ... Z</strong> · 12</summary>
+<summary><strong>S ... Z</strong> · 13</summary>
 
 - **[Schedule I](https://neoru-droid.com/en/games/schedule-i/)** · [GitHub](https://github.com/neoru-droid/schedule-i-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34386&p=474344#p474344) · Early access
 - **[Slotbound](https://neoru-droid.com/en/games/slotbound/)** · [GitHub](https://github.com/neoru-droid/slotbound-mod-ru)
+- **[Sovereign Tower](https://neoru-droid.com/en/games/sovereign-tower/)** · [GitHub](https://github.com/neoru-droid/sovereign-tower-mod-ru) · Early access
 - **[SULFUR](https://neoru-droid.com/en/games/sulfur/)** · [GitHub](https://github.com/neoru-droid/sulfur-mod-ru)
 - **[Tainted Grail: The Fall of Avalon](https://neoru-droid.com/en/games/tainted-grail-foa/)** · [GitHub](https://github.com/neoru-droid/tainted-grail-foa-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=39344&p=475328#p475328) · Early access
 - **[The Elder Scrolls V: Skyrim Special Edition](https://neoru-droid.com/en/games/skyrim-se/)** · [GitHub](https://github.com/neoru-droid/skyrim-se-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=29028&p=474593#p474593) · Early access
@@ -84,7 +85,7 @@
 </details>
 
 <details>
-<summary><strong>Русификаторы</strong> · 18 игр</summary>
+<summary><strong>Русификаторы</strong> · 19 игр</summary>
 
 [Как установить](https://neoru-droid.com/kak-ustanovit/) · [Руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)
 
@@ -105,6 +106,7 @@
 - **[Rage in Peace](https://neoru-droid.com/games/rage-in-peace/)** · [GitHub](https://github.com/neoru-droid/rage-in-peace-ru)
 - **[Rekindled: Cozy Tavern Life](https://neoru-droid.com/games/rekindled/)** · [GitHub](https://github.com/neoru-droid/rekindled-ru)
 
+- **[Sovereign Tower](https://neoru-droid.com/games/sovereign-tower/)** · [GitHub](https://github.com/neoru-droid/sovereign-tower-ru)
 - **[The Magus Circle](https://neoru-droid.com/games/the-magus-circle/)** · [GitHub](https://github.com/neoru-droid/the-magus-circle-ru)
 - **[Thief: The Dark Project Remastered](https://neoru-droid.com/games/thief-remastered/)** · [GitHub](https://github.com/neoru-droid/thief-remastered-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3850479662)
 - **[We March as One](https://neoru-droid.com/games/we-march-as-one/)** · [GitHub](https://github.com/neoru-droid/we-march-as-one-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840161059)
@@ -113,7 +115,7 @@
 </details>
 
 <details>
-<summary><strong>Мод-меню и .CT</strong> · 63 игры</summary>
+<summary><strong>Мод-меню и .CT</strong> · 64 игры</summary>
 
 <details>
 <summary><strong>0 ... F</strong> · 19</summary>
@@ -180,13 +182,14 @@
 </details>
 
 <details>
-<summary><strong>S ... Z</strong> · 17</summary>
+<summary><strong>S ... Z</strong> · 18</summary>
 
 - **[Sandustry](https://neoru-droid.com/games/sandustry/)** · [GitHub](https://github.com/neoru-droid/sandustry-mod-ru)
 - **[Schedule I](https://neoru-droid.com/games/schedule-i/)** · [GitHub](https://github.com/neoru-droid/schedule-i-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34386&p=474344#p474344) · Ранний доступ к моду
 - **[SHRED A BILLION](https://neoru-droid.com/games/shred-a-billion/)** · [GitHub](https://github.com/neoru-droid/shred-a-billion-mod-ru)
 - **[Ski-E-O! Ski Resort Tycoon](https://neoru-droid.com/games/ski-e-o/)** · [GitHub](https://github.com/neoru-droid/ski-e-o-mod-ru)
 - **[Slotbound](https://neoru-droid.com/games/slotbound/)** · [GitHub](https://github.com/neoru-droid/slotbound-mod-ru)
+- **[Sovereign Tower](https://neoru-droid.com/games/sovereign-tower/)** · [GitHub](https://github.com/neoru-droid/sovereign-tower-mod-ru) · Ранний доступ к моду
 - **[SULFUR](https://neoru-droid.com/games/sulfur/)** · [GitHub](https://github.com/neoru-droid/sulfur-mod-ru)
 - **[Tainted Grail: The Fall of Avalon](https://neoru-droid.com/games/tainted-grail-foa/)** · [GitHub](https://github.com/neoru-droid/tainted-grail-foa-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=39344&p=475328#p475328) · Ранний доступ к моду
 - **[The Elder Scrolls V: Skyrim Special Edition](https://neoru-droid.com/games/skyrim-se/)** · [GitHub](https://github.com/neoru-droid/skyrim-se-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=29028&p=474593#p474593) · Ранний доступ к моду
