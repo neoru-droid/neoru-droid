@@ -74,7 +74,7 @@
 - **[Valheim](https://neoru-droid.com/en/games/valheim/)** · [GitHub](https://github.com/neoru-droid/valheim-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=22128&p=474314#p474314) · Early access
 - **[Warhammer 40,000: Dawn of War IV](https://neoru-droid.com/en/games/dawn-of-war-4/)** · [GitHub](https://github.com/neoru-droid/dawn-of-war-4-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41629&p=474835#p474835) · Early access
 - **[Warhammer Survivors](https://neoru-droid.com/en/games/warhammer-survivors/)** · [GitHub](https://github.com/neoru-droid/warhammer-survivors-mod-ru)
-- **[Zombies Aren&#x27;t Real](https://neoru-droid.com/en/games/zombies-arent-real/)** · [GitHub](https://github.com/neoru-droid/zombies-arent-real-trainer-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41817) · Early access
+- **[Zombies Aren&#x27;t Real](https://neoru-droid.com/en/games/zombies-arent-real/)** · [GitHub](https://github.com/neoru-droid/zombies-arent-real-trainer-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41817)
 
 </details>
 
@@ -201,7 +201,7 @@
 - **[Warhammer 40,000: Dawn of War IV](https://neoru-droid.com/games/dawn-of-war-4/)** · [GitHub](https://github.com/neoru-droid/dawn-of-war-4-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41629&p=474835#p474835) · Ранний доступ к моду
 - **[Warhammer Survivors](https://neoru-droid.com/games/warhammer-survivors/)** · [GitHub](https://github.com/neoru-droid/warhammer-survivors-mod-ru)
 - **[We March as One](https://neoru-droid.com/games/we-march-as-one/)** · [GitHub](https://github.com/neoru-droid/we-march-as-one-trainer-ru)
-- **[Zombies Aren&#x27;t Real](https://neoru-droid.com/games/zombies-arent-real/)** · [GitHub](https://github.com/neoru-droid/zombies-arent-real-trainer-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41817) · Ранний доступ к моду
+- **[Zombies Aren&#x27;t Real](https://neoru-droid.com/games/zombies-arent-real/)** · [GitHub](https://github.com/neoru-droid/zombies-arent-real-trainer-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41817)
 
 </details>
 
