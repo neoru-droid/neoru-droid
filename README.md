@@ -2,8 +2,8 @@
 
 <p align="center"><a href="https://neoru-droid.com/en/"><picture><source media="(max-width: 542px), (min-width: 768px) and (max-width: 830px)" srcset="media/go-en-phone.png"><img src="media/go-en.png" width="49%" alt="EN · Browse games"></picture></a> <a href="https://neoru-droid.com/"><picture><source media="(max-width: 542px), (min-width: 768px) and (max-width: 830px)" srcset="media/go-ru-phone.png"><img src="media/go-ru.png" width="49%" alt="RU · Найти игру"></picture></a></p>
 
-<p align="center"><a href="https://neoru-droid.com/games/professor-layton-new-world-of-steam/#download-box" title="Professor Layton and the New World of Steam · Бесплатный русификатор"><picture><source media="(max-width: 576px), (min-width: 768px) and (max-width: 895px)" srcset="media/daily-ru-professor-layton-new-world-of-steam-narrow.webp"><img src="media/daily-ru-professor-layton-new-world-of-steam.webp" width="49%" alt="Professor Layton and the New World of Steam · Бесплатный русификатор"></picture></a> <a href="https://neoru-droid.com/games/pc-store-together/#download-box" title="PC Store Together · Бесплатное мод-меню"><picture><source media="(max-width: 576px), (min-width: 768px) and (max-width: 895px)" srcset="media/daily-mod-pc-store-together-narrow.webp"><img src="media/daily-mod-pc-store-together.webp" width="49%" alt="PC Store Together · Бесплатное мод-меню"></picture></a><br>
-<a href="https://neoru-droid.com/games/megabonk/#public-edition" title="Megabonk · Бесплатная таблица Cheat Engine"><picture><source media="(max-width: 576px), (min-width: 768px) and (max-width: 895px)" srcset="media/daily-ct-megabonk-narrow.webp"><img src="media/daily-ct-megabonk.webp" width="49%" alt="Megabonk · Бесплатная таблица Cheat Engine"></picture></a> <a href="https://neoru-droid.com/games/hollow-knight-silksong/#early-edition" title="Hollow Knight: Silksong · Ранний доступ к мод-меню на Boosty"><picture><source media="(max-width: 576px), (min-width: 768px) and (max-width: 895px)" srcset="media/daily-early-hollow-knight-silksong-narrow.webp"><img src="media/daily-early-hollow-knight-silksong.webp" width="49%" alt="Hollow Knight: Silksong · Ранний доступ к мод-меню на Boosty"></picture></a></p>
+<p align="center"><a href="https://neoru-droid.com/games/broken-reality/#download-box" title="Broken Reality · Бесплатный русификатор"><picture><source media="(max-width: 576px), (min-width: 768px) and (max-width: 895px)" srcset="media/daily-ru-broken-reality-narrow.webp"><img src="media/daily-ru-broken-reality.webp" width="49%" alt="Broken Reality · Бесплатный русификатор"></picture></a> <a href="https://neoru-droid.com/games/how-they-built-the-pyramids/#download-box" title="How They Built the Pyramids · Бесплатное мод-меню"><picture><source media="(max-width: 576px), (min-width: 768px) and (max-width: 895px)" srcset="media/daily-mod-how-they-built-the-pyramids-narrow.webp"><img src="media/daily-mod-how-they-built-the-pyramids.webp" width="49%" alt="How They Built the Pyramids · Бесплатное мод-меню"></picture></a><br>
+<a href="https://neoru-droid.com/games/quarantine-zone-the-last-check/#public-edition" title="Quarantine Zone: The Last Check · Бесплатная таблица Cheat Engine"><picture><source media="(max-width: 576px), (min-width: 768px) and (max-width: 895px)" srcset="media/daily-ct-quarantine-zone-the-last-check-narrow.webp"><img src="media/daily-ct-quarantine-zone-the-last-check.webp" width="49%" alt="Quarantine Zone: The Last Check · Бесплатная таблица Cheat Engine"></picture></a> <a href="https://neoru-droid.com/games/menace/#early-edition" title="MENACE · Ранний доступ к мод-меню на Boosty"><picture><source media="(max-width: 576px), (min-width: 768px) and (max-width: 895px)" srcset="media/daily-early-menace-narrow.webp"><img src="media/daily-early-menace.webp" width="49%" alt="MENACE · Ранний доступ к мод-меню на Boosty"></picture></a></p>
 
 <details>
 <summary><strong>EN</strong> · Mods, .CT files & guides</summary>
@@ -17,9 +17,9 @@
 - **[9 Kings](https://neoru-droid.com/en/games/9-kings/)** · [GitHub](https://github.com/neoru-droid/9-kings-mod-ru)
 - **[Abyssal Lapidary](https://neoru-droid.com/en/games/abyssal-lapidary/)** · [GitHub](https://github.com/neoru-droid/abyssal-lapidary-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41777)
 - **[Attack on Titan 3 / A.O.T. 3](https://neoru-droid.com/en/games/attack-on-titan-3/)** · [GitHub](https://github.com/neoru-droid/attack-on-titan-3-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41764&p=474129#p474129) · Early access
-- **[Cairn](https://neoru-droid.com/en/games/cairn/)** · [GitHub](https://github.com/neoru-droid/cairn-mod-ru) · Early access
+- **[Cairn](https://neoru-droid.com/en/games/cairn/)** · [GitHub](https://github.com/neoru-droid/cairn-mod-ru)
 - **[Cult of the Lamb](https://neoru-droid.com/en/games/cult-of-the-lamb/)** · [GitHub](https://github.com/neoru-droid/cult-of-the-lamb-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34583&p=474318#p474318)
-- **[Defilade](https://neoru-droid.com/en/games/defilade/)** · [GitHub](https://github.com/neoru-droid/defilade-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41753&p=474677#p474677) · Early access
+- **[Defilade](https://neoru-droid.com/en/games/defilade/)** · [GitHub](https://github.com/neoru-droid/defilade-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41753&p=474677#p474677)
 - **[Dirt Town](https://neoru-droid.com/en/games/dirt-town/)** · [GitHub](https://github.com/neoru-droid/dirt-town-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?p=474151#p474151)
 - **[Drink the Ocean](https://neoru-droid.com/en/games/drink-the-ocean/)** · [GitHub](https://github.com/neoru-droid/drink-the-ocean-mod-ru) · Early access
 - **[Drunken Goddess Reflux](https://neoru-droid.com/en/games/drunken-goddess-reflux/)** · [GitHub](https://github.com/neoru-droid/drunken-goddess-reflux-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41785)
@@ -85,7 +85,7 @@
 </details>
 
 <details>
-<summary><strong>Русификаторы</strong> · 19 игр</summary>
+<summary><strong>Русификаторы</strong> · 20 игр</summary>
 
 [Как установить](https://neoru-droid.com/kak-ustanovit/) · [Руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)
 
@@ -93,6 +93,7 @@
 - **[Am I Nima](https://neoru-droid.com/games/am-i-nima/)** · [GitHub](https://github.com/neoru-droid/am-i-nima-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3847378430)
 - **[Attack on Titan 3 / A.O.T. 3](https://neoru-droid.com/games/attack-on-titan-3/)** · [GitHub](https://github.com/neoru-droid/attack-on-titan-3-ru)
 - **[Broken Reality](https://neoru-droid.com/games/broken-reality/)** · [GitHub](https://github.com/neoru-droid/broken-reality-ru)
+- **[Cairn](https://neoru-droid.com/games/cairn/)** · [GitHub](https://github.com/neoru-droid/cairn-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3866540238)
 - **[Defilade](https://neoru-droid.com/games/defilade/)** · [GitHub](https://github.com/neoru-droid/defilade-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3856988157)
 - **[Deleted Wiki: Clean Up the Lost Files](https://neoru-droid.com/games/deleted-wiki/)** · [GitHub](https://github.com/neoru-droid/deleted-wiki-ru) · [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3842897222)
 - **[FINAL FANTASY RESONANCE](https://neoru-droid.com/games/final-fantasy-resonance/)** · [GitHub](https://github.com/neoru-droid/final-fantasy-resonance-ru)
@@ -126,10 +127,10 @@
 - **[Am I Nima](https://neoru-droid.com/games/am-i-nima/)** · [GitHub](https://github.com/neoru-droid/am-i-nima-mod-ru)
 - **[Attack on Titan 3 / A.O.T. 3](https://neoru-droid.com/games/attack-on-titan-3/)** · [GitHub](https://github.com/neoru-droid/attack-on-titan-3-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41764&p=474129#p474129) · Ранний доступ к моду
 - **[Booster Pack Heroes](https://neoru-droid.com/games/booster-pack-heroes/)** · [GitHub](https://github.com/neoru-droid/booster-pack-heroes-mod-ru)
-- **[Cairn](https://neoru-droid.com/games/cairn/)** · [GitHub](https://github.com/neoru-droid/cairn-mod-ru) · Ранний доступ к моду
+- **[Cairn](https://neoru-droid.com/games/cairn/)** · [GitHub](https://github.com/neoru-droid/cairn-mod-ru)
 - **[Can &#x27;Em All](https://neoru-droid.com/games/can-em-all/)** · [GitHub](https://github.com/neoru-droid/can-em-all-mod-ru)
 - **[Cult of the Lamb](https://neoru-droid.com/games/cult-of-the-lamb/)** · [GitHub](https://github.com/neoru-droid/cult-of-the-lamb-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34583&p=474318#p474318)
-- **[Defilade](https://neoru-droid.com/games/defilade/)** · [GitHub](https://github.com/neoru-droid/defilade-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41753&p=474677#p474677) · Ранний доступ к моду
+- **[Defilade](https://neoru-droid.com/games/defilade/)** · [GitHub](https://github.com/neoru-droid/defilade-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41753&p=474677#p474677)
 - **[Deleted Wiki: Clean Up the Lost Files](https://neoru-droid.com/games/deleted-wiki/)** · [GitHub](https://github.com/neoru-droid/deleted-wiki-trainer-ru)
 - **[Dice Hoarder](https://neoru-droid.com/games/dice-hoarder/)** · [GitHub](https://github.com/neoru-droid/dice-hoarder-mod-ru)
 - **[Dirt Town](https://neoru-droid.com/games/dirt-town/)** · [GitHub](https://github.com/neoru-droid/dirt-town-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?p=474151#p474151)
