@@ -21,7 +21,7 @@
 - **[Cult of the Lamb](https://neoru-droid.com/en/games/cult-of-the-lamb/)** · [GitHub](https://github.com/neoru-droid/cult-of-the-lamb-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34583&p=474318#p474318)
 - **[Defilade](https://neoru-droid.com/en/games/defilade/)** · [GitHub](https://github.com/neoru-droid/defilade-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41753&p=474677#p474677)
 - **[Dirt Town](https://neoru-droid.com/en/games/dirt-town/)** · [GitHub](https://github.com/neoru-droid/dirt-town-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?p=474151#p474151)
-- **[Drink the Ocean](https://neoru-droid.com/en/games/drink-the-ocean/)** · [GitHub](https://github.com/neoru-droid/drink-the-ocean-mod-ru) · Early access
+- **[Drink the Ocean](https://neoru-droid.com/en/games/drink-the-ocean/)** · [GitHub](https://github.com/neoru-droid/drink-the-ocean-mod-ru)
 - **[Drunken Goddess Reflux](https://neoru-droid.com/en/games/drunken-goddess-reflux/)** · [GitHub](https://github.com/neoru-droid/drunken-goddess-reflux-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41785)
 - **[Dumpster Gang](https://neoru-droid.com/en/games/dumpster-gang/)** · [GitHub](https://github.com/neoru-droid/dumpster-gang-mod-ru)
 - **[FINAL FANTASY RESONANCE](https://neoru-droid.com/en/games/final-fantasy-resonance/)** · [GitHub](https://github.com/neoru-droid/final-fantasy-resonance-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41226&p=474335#p474335)
@@ -134,7 +134,7 @@
 - **[Deleted Wiki: Clean Up the Lost Files](https://neoru-droid.com/games/deleted-wiki/)** · [GitHub](https://github.com/neoru-droid/deleted-wiki-trainer-ru)
 - **[Dice Hoarder](https://neoru-droid.com/games/dice-hoarder/)** · [GitHub](https://github.com/neoru-droid/dice-hoarder-mod-ru)
 - **[Dirt Town](https://neoru-droid.com/games/dirt-town/)** · [GitHub](https://github.com/neoru-droid/dirt-town-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?p=474151#p474151)
-- **[Drink the Ocean](https://neoru-droid.com/games/drink-the-ocean/)** · [GitHub](https://github.com/neoru-droid/drink-the-ocean-mod-ru) · Ранний доступ к моду
+- **[Drink the Ocean](https://neoru-droid.com/games/drink-the-ocean/)** · [GitHub](https://github.com/neoru-droid/drink-the-ocean-mod-ru)
 - **[Drunken Goddess Reflux](https://neoru-droid.com/games/drunken-goddess-reflux/)** · [GitHub](https://github.com/neoru-droid/drunken-goddess-reflux-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41785)
 - **[Dumpster Gang](https://neoru-droid.com/games/dumpster-gang/)** · [GitHub](https://github.com/neoru-droid/dumpster-gang-mod-ru)
 - **[Dungeonbound](https://neoru-droid.com/games/dungeonbound/)** · [GitHub](https://github.com/neoru-droid/dungeonbound-mod-ru)
