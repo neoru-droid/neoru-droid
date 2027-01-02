@@ -17,7 +17,7 @@
 - **[9 Kings](https://neoru-droid.com/en/games/9-kings/)** · [GitHub](https://github.com/neoru-droid/9-kings-mod-ru)
 - **[Abyssal Lapidary](https://neoru-droid.com/en/games/abyssal-lapidary/)** · [GitHub](https://github.com/neoru-droid/abyssal-lapidary-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41777)
 - **[Attack on Titan 3 / A.O.T. 3](https://neoru-droid.com/en/games/attack-on-titan-3/)** · [GitHub](https://github.com/neoru-droid/attack-on-titan-3-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41764&p=474129#p474129) · Early access
-- **[Cairn](https://neoru-droid.com/en/games/cairn/)** · [GitHub](https://github.com/neoru-droid/cairn-mod-ru)
+- **[Cairn](https://neoru-droid.com/en/games/cairn/)** · [GitHub](https://github.com/neoru-droid/cairn-mod-ru) · Early access
 - **[Cult of the Lamb](https://neoru-droid.com/en/games/cult-of-the-lamb/)** · [GitHub](https://github.com/neoru-droid/cult-of-the-lamb-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34583&p=474318#p474318)
 - **[Defilade](https://neoru-droid.com/en/games/defilade/)** · [GitHub](https://github.com/neoru-droid/defilade-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41753&p=474677#p474677)
 - **[Dirt Town](https://neoru-droid.com/en/games/dirt-town/)** · [GitHub](https://github.com/neoru-droid/dirt-town-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?p=474151#p474151)
@@ -127,7 +127,7 @@
 - **[Am I Nima](https://neoru-droid.com/games/am-i-nima/)** · [GitHub](https://github.com/neoru-droid/am-i-nima-mod-ru)
 - **[Attack on Titan 3 / A.O.T. 3](https://neoru-droid.com/games/attack-on-titan-3/)** · [GitHub](https://github.com/neoru-droid/attack-on-titan-3-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41764&p=474129#p474129) · Ранний доступ к моду
 - **[Booster Pack Heroes](https://neoru-droid.com/games/booster-pack-heroes/)** · [GitHub](https://github.com/neoru-droid/booster-pack-heroes-mod-ru)
-- **[Cairn](https://neoru-droid.com/games/cairn/)** · [GitHub](https://github.com/neoru-droid/cairn-mod-ru)
+- **[Cairn](https://neoru-droid.com/games/cairn/)** · [GitHub](https://github.com/neoru-droid/cairn-mod-ru) · Ранний доступ к моду
 - **[Can &#x27;Em All](https://neoru-droid.com/games/can-em-all/)** · [GitHub](https://github.com/neoru-droid/can-em-all-mod-ru)
 - **[Cult of the Lamb](https://neoru-droid.com/games/cult-of-the-lamb/)** · [GitHub](https://github.com/neoru-droid/cult-of-the-lamb-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=34583&p=474318#p474318)
 - **[Defilade](https://neoru-droid.com/games/defilade/)** · [GitHub](https://github.com/neoru-droid/defilade-mod-ru) · [FearLess CE](https://fearlessrevolution.com/viewtopic.php?f=4&t=41753&p=474677#p474677)
